@@ -1,0 +1,21 @@
+{
+  "version": "yo-verify-v0.1",
+  "scope": "stored_public_transaction_fixture",
+  "chain": "solana",
+  "claim": {
+    "signature": "3LFVfS5nDfehDUJbteHUGdAAa2nePE8D3ySuHGTykW35Uz9M6nyQXK1CnCgWscoBhh8SVDKukdkp2vVnbFUxZhaS",
+    "mint": "ornwNKzfS4FFQ81ibSfZLvTwUXgETnsG3YpUxyoPumP",
+    "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "amountAtoms": "252297000"
+  },
+  "evidenceHash": "d66ec6bb5e3b9d992656de98bd3cff8c8ca21b38e37cde190e9080a10af098f7",
+  "slot": 487553896,
+  "verdict": "verified",
+  "reason": "independent_route_balance_check",
+  "observed": {
+    "amountAtoms": "252297000",
+    "walletDebitAtoms": "255000000",
+    "receivedAtoms": "17850374120227",
+    "basis": "independent-route-balances-v1"
+  }
+}

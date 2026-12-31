@@ -1,0 +1,16 @@
+{
+  "version": "yo-verify-v0.1",
+  "scope": "stored_public_transaction_fixture",
+  "chain": "solana",
+  "claim": {
+    "signature": "3LFVfS5nDfehDUJbteHUGdAAa2nePE8D3ySuHGTykW35Uz9M6nyQXK1CnCgWscoBhh8SVDKukdkp2vVnbFUxZhaS",
+    "mint": "ornwNKzfS4FFQ81ibSfZLvTwUXgETnsG3YpUxyoPumP",
+    "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "amountAtoms": "252297000"
+  },
+  "evidenceHash": null,
+  "slot": null,
+  "verdict": "unsupported",
+  "reason": "missing_mismatched_or_failed_transaction",
+  "observed": null
+}
