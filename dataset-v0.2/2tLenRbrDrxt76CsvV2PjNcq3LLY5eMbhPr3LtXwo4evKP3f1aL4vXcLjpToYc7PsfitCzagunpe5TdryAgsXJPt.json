@@ -1,0 +1,18 @@
+{
+  "slot": 487647315,
+  "transaction": {
+    "signatures": [
+      "2tLenRbrDrxt76CsvV2PjNcq3LLY5eMbhPr3LtXwo4evKP3f1aL4vXcLjpToYc7PsfitCzagunpe5TdryAgsXJPt"
+    ]
+  },
+  "meta": {
+    "err": {
+      "InstructionError": [
+        0,
+        {
+          "Custom": 6000
+        }
+      ]
+    }
+  }
+}

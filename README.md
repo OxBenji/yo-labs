@@ -31,3 +31,9 @@ The evidence digest is identical to the previously published [example receipt](h
 The project is early; the code is the evidence. No token is required to run the demo, and the token conveys no product rights.
 
 Website: https://justsayyo.xyz
+
+## v0.2: transaction status check
+
+Run `node test-status.mjs`. The fixed dataset contains the first 30 finalized transaction signatures returned for the YO mint on Dec 31, 2026. Before writing the status method, we froze labels from the signature-list RPC endpoint; transaction status evidence came from a separate getTransaction request. There were 28 succeeded and two failed transactions. All 30 expected claims were verified and all 30 opposite-status claims contradicted; missing evidence returned unsupported. No false verified result occurred in this small test.
+
+The public fixtures contain only the slot, transaction signature and error field from stored RPC responses, rather than complete transactions. The digest identifies that minimal evidence; it does not prove finality, RPC correctness or signature authenticity. Both endpoints were served by the same RPC provider, so this is API consistency, not independent consensus. The set is not a blind external benchmark. The prior swap-input checker remains restricted to its demonstrated pattern. No broader swap, token-balance, or autonomous agent capability is claimed by this release.

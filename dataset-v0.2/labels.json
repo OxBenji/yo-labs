@@ -1,0 +1,158 @@
+{
+  "source": "Solana mainnet getSignaturesForAddress, finalized",
+  "selection": "first 30 returned, no cherry-picking",
+  "retrievedAt": "2026-12-31T16:41:45.860Z",
+  "mint": "ornwNKzfS4FFQ81ibSfZLvTwUXgETnsG3YpUxyoPumP",
+  "rows": [
+    {
+      "signature": "3pKJfewAb7wHccCcXTBrSNm9M1ka9qbgDk9PBXPEcHKZ67zQTuPinQr6xybK72QBNxm2zjM8h69z8jofena6bgeb",
+      "slot": 488262718,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "5QPvRcUN9dSLaDf1SqscRABo6fFTWeaGNiDmcDiLsynjTnLRCgymbEcPzgSaRwSAxERqsb1s9gntoagCAiJA4Uyi",
+      "slot": 488230072,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "5DEXrPf2pHLmUmxoixiAnnfaB2cj6ZRejE7TnST7cYawkmpiycTLK59J53SUfSxHjXg5J6ainsxk8vGKKzCQnucq",
+      "slot": 488227291,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "3Wbh2ZPYd26SQZNoTvKJdsBTewrpxVGRd6uSagpVdCvwQoNUhS4e47eDeJDpN1YM7fqSxi7UtHFE2hCyAvuE1xFE",
+      "slot": 488222722,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "3xbqpeQRMnsXLYb4RyGmRLtQZaLzx5oPjRp6gT4GKQJjub4wswJcP1W85BQAdiqzcwZxezb8x9gq8tkhjSVws4tb",
+      "slot": 488148610,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "5BmbK9JjpyHtKErcsP7h6TexKRNp1rxVTgtg8YVccVee87Bi6oRKmN1kXvWaDLgfmDD3d5K9xQsH69mnqcKyV8U9",
+      "slot": 488038233,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "5KM23WUPoCx1h6uwr7zqYGMcHJ5ZSyDSrKrLvamJYitH76fvDQ3n5A75zN6azuSVu7q5RBwcVu823Xhfysf2LoZ7",
+      "slot": 488032958,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "61evtMpLt3aSrJFbx1r3ZG7rrddrjR7y4THMbSrb9WHVBeY3vGHqFyw3dZyxJHycRQXE4DTfHZZJ1RhW9RpnkWcd",
+      "slot": 488017524,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "5KEhyh8EwXUWkibTU3WW8dsTpw3GmANqdhf6yyPzMhDcyqwemrFoWAxppvoAi5LQtvRBRPYRpTWVzFG21WMvNkfE",
+      "slot": 488017410,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "3xFCSw2SPdjmWpXexVQ7kS8aU448L5yhDQBGHEAHVwbwLHG92ymb8LrbdrDWN1LyzJGryn2aEPbi6e53w3MUU4Wd",
+      "slot": 487993235,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "aagZ7xsRX56aQsh1pX9Ro5DhWddnMcph4yvY2MgMdwgkCWkyYeYke1ZRgjwbMWpdGMHY6xYwdbcSNRTXGnQvDSV",
+      "slot": 487974643,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "mZD7v2mw2HfYZaEGxwQ8Hk1pJCzdUvKy25cqgUyPPir6Kko2RbSX5HbGUHmdDYRRJJFZ42tF37HdMrub1j8wYoU",
+      "slot": 487971777,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "3zeiWKrTntaeFquEVUqdkeZHfPRkGsL5gtccEc6fbX6qETDMTf7ABiy4vq3sTs2UHMH6BRQKU9xTWAjPkJ8tXPyy",
+      "slot": 487957209,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "41eZxen5xiVdGG4Zt8m2tvDqDGzbWd3tpf3ihqJctzPNNjCKQKJpABwxK9sAnsqiZEH2nEQNmtwzMZ9ju1EST6Vz",
+      "slot": 487918082,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "3KEA5ahWbMfszk3F7mpRZnrWJ5tR7fv9XX7TRQ78EQpsyabT4Jqc2QzbPpCHiHJcoC2K7c4npzZYDqjpHxCeBcxg",
+      "slot": 487903610,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "2cckF92fCDadFWTpr6d8m3YBRxZxz9z7qBBMoxabAiPBfgujHpV7En2TgEzWq1up3jx51pnELmDkvtEJsAe8FcQ",
+      "slot": 487902137,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "4cg6mHFQbQAwsojCMyaQHjJ5wmnNzJPaVB1E1S8qhEUP1T5Pj9KBsM44iGsZWpkHCgkTjQ3WUrx7Wog78CAkDfri",
+      "slot": 487887719,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "bJu1cn8fBexGYXmNcKphac1Nb2qjxGAXLhm78YHDPjh436UWmZU8LaVtTGSFdVear9SCyysUn4q7DChxveGeeUQ",
+      "slot": 487887144,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "5aPoVsvGhpXrE5YSv8V2Kfi96eBgroM9kocoXF9LdUtFUAcKhDRoUC1QWJ9Pgq6DjH6oJmB6AbcGrtFqZBn4hbF2",
+      "slot": 487846728,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "65MPNhz1P2v1vxK6vP22EGJktWzde36SUYndHWCuJFt7fgQSm5WCPC8ri3UDaSJmaNVu5K2tZk1HJfwtFgpVi9ak",
+      "slot": 487841270,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "2hNQeafewjvuxNVrc5zp5ioNwAAFNcwYuC1zAvtp2RTByFq6sPJHFS3orHALwa9nx7vgYvTzq6HTedCYp3H9XjqP",
+      "slot": 487840957,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "5ZGcdz9uxF6MC23qgfxZFi8jSPxmNXLh7DXkK3Bq4tUxtJLqExGR8ur4WpPvc4p1ab23E23pR4qGEdXArdFQQUNx",
+      "slot": 487825755,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "2tLenRbrDrxt76CsvV2PjNcq3LLY5eMbhPr3LtXwo4evKP3f1aL4vXcLjpToYc7PsfitCzagunpe5TdryAgsXJPt",
+      "slot": 487647315,
+      "expectedStatus": "failed"
+    },
+    {
+      "signature": "5JW213wAgMbAJDdgeugfqc542V49zMQT3JfuE3gJBZU1RWJfS1j2C2MJt19vcsUKaLwJCHg5QwSJue4JLF5iboF8",
+      "slot": 487647315,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "JWNebYXoUSGLYQZD5wnrxk1d2iyuRfkS6j8VeLg8yTqyx7Z522FmwrrPpk1yfxEZviatXcdPP9arYahfW3Yq9qP",
+      "slot": 487636829,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "3H8AXSJ5EWGENAeYREKeofwzZCAMshecHkd9aCMoKd3EwgpT6v22t9V6qQHFseLKzP8ZN7h2sVzR5KeHH6VXPS7W",
+      "slot": 487636829,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "3VgpjTXCCjhJtQJ9XpDMhj7sfuscivqUSjww4tBw8Rpbg4ThfAhLdwbBm8YzbEvPr5i1mg9MR5cJtyq1L4jBMzDH",
+      "slot": 487636828,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "2zJ7m8CUyS3JhJmrohY7Levhw2xoYi9goENU23tLHCKb5YJHtnExRs9RnWKNyGWgtrdMDtFG8fGqMbqpkFXky1yk",
+      "slot": 487636828,
+      "expectedStatus": "failed"
+    },
+    {
+      "signature": "3oNxVz1nRVcBE6az9ZRg82C4t1uGAfVt8vbMny9ZsTwJjfLNNL2hvoXE8s4RSXtMUUKSmycEZk32PbiRuD79STdG",
+      "slot": 487636828,
+      "expectedStatus": "succeeded"
+    },
+    {
+      "signature": "Zv5VsuWhCeSx6UUhMnYNbaRR9XALpqET8PkCLqMZCHSB8qb8taWdmpVJ1a4UpVZWWNfJ4CaR6jhnLM3zgMX3qiG",
+      "slot": 487636827,
+      "expectedStatus": "succeeded"
+    }
+  ]
+}
