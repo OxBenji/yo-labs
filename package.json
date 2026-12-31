@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "test": "node demo.mjs && node test-status.mjs && node replay-live-status.mjs && node connect-demo.mjs"
+    "test": "node demo.mjs && node test-status.mjs && node replay-live-status.mjs && node connect-demo.mjs && node test-dflow.mjs"
   },
   "engines": {
     "node": ">=22"
