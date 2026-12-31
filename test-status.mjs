@@ -13,4 +13,4 @@ for(const row of labels.rows){
  assert.equal(verifyStatus({signature:row.signature,status:row.expectedStatus},null).verdict,'unsupported');
 }
 console.log(JSON.stringify({frozenTransactions:30,stored:30-missing,correctPair:correct,realFailed:failed,falseVerified,missing},null,2));
-assert.equal(falseVerified,0);assert.equal(correct,30-missing);
+assert.equal(missing,0,"Frozen dataset fixtures missing or unreadable");assert.equal(falseVerified,0);assert.equal(correct,30);assert.equal(failed,2);
