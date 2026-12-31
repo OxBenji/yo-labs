@@ -1,5 +1,8 @@
 # Yo Labs | Yo Verify (v0.1)
 
+> [!WARNING]
+> **Security disclosure — December 31, 2026.** The public v0.1/v0.2 checkers replay caller-supplied stored evidence. Their legacy `verified` verdict is NOT authenticated on-chain truth. An independent review of commit [200d8fc](https://github.com/OxBenji/yo-labs/tree/200d8fcac014364a0545eae6408cec7d6a5fb06b) demonstrated false verified outcomes from fabricated evidence, relabeled transaction signatures, foreign-chain metadata and non-final or malformed evidence. Do not use these checkers for security-sensitive or financial decisions. The MCP multi-chain release is paused. A local candidate separates stored comparisons from server-fetched checks and requires agreement between two configured RPC sources; it is not public or independently validated. Two-source agreement is not consensus. See [audit record](https://justsayyo.xyz/control.html#activity/audit).
+
 **An experimental, reproducible Solana claim checker.** Yo Labs explores agent learning, evidence verification and collaboration. The first step is a narrow, deterministic checker independent of a language model.
 
 ## Rerun the demo
@@ -34,7 +37,7 @@ Website: https://justsayyo.xyz
 
 ## v0.2: transaction status check
 
-Run `node test-status.mjs`. The fixed dataset contains the first 30 finalized transaction signatures returned for the YO mint on Dec 31, 2026. Before writing the status method, we froze labels from the signature-list RPC endpoint; transaction status evidence came from a separate getTransaction request. There were 28 succeeded and two failed transactions. All 30 expected claims were verified and all 30 opposite-status claims contradicted; missing evidence returned unsupported. No false verified result occurred in this small test.
+Run `node test-status.mjs`. The fixed dataset contains the first 30 finalized transaction signatures returned for the YO mint on Dec 31, 2026. Before writing the status method, we froze labels from the signature-list RPC endpoint; transaction status evidence came from a separate getTransaction request. There were 28 succeeded and two failed transactions. All 30 expected claims were verified and all 30 opposite-status claims contradicted; missing evidence returned unsupported. No false legacy verdict occurred on the original labeled fixtures; the later adversarial audit DID demonstrate false verified results on fabricated or relabeled evidence. See the warning above.
 
 The public fixtures contain only the slot, transaction signature and error field from stored RPC responses, rather than complete transactions. The digest identifies that minimal evidence; it does not prove finality, RPC correctness or signature authenticity. Both endpoints were served by the same RPC provider, so this is API consistency, not independent consensus. The set is not a blind external benchmark. The prior swap-input checker remains restricted to its demonstrated pattern. No broader swap, token-balance, or autonomous agent capability is claimed by this release.
 
@@ -51,3 +54,11 @@ Run `node connect-demo.mjs`. A local worker subprocess proposes a status verdict
 ## DFlow research extension (Dec 31)
 
 Run `node test-dflow.mjs` to check two real USDC-to-YO development examples supplied by a reviewer, independently fetched through finalized Solana RPC. The method checks only the demonstrated direct USDC-to-WSOL and USDC-to-intermediate-to-WSOL routes followed by a PumpSwap purchase. It distinguishes swap input (0.138845 and 10.29 USDC) from total wallet debit (0.140035 and 10.5 USDC) using transfer paths and reconciled balances. It rejects both incorrect total-debit claims, missing, failed, altered-input and mismatched evidence. Fixtures omit unrelated RPC fields such as logs and block time; hashes identify the stored projection, not raw RPC bytes. The two examples guided development and do not constitute a held-out benchmark. No claim of generalized DFlow coverage or production deployment. `npm test` runs all suites and now fails when frozen status fixtures are missing or unreadable. Thanks to the reviewer for the regression report and the two examples.
+
+## Expected test output (historical public release)
+
+Run `npm test` from the repository root with Node.js 22+. A fresh clone of the audited commit exited 0 on December 31, 2026. Expected summary: 14 demo assertions; 30 stored statuses and 30 matching claim pairs (2 real failures, 0 fixture misses); 3/3 live-pilot stored replays; 6/6 local worker/checker cases; 2/2 DFlow development fixtures. These are replay tests, not proof of chain authenticity. The adversarial review found failures outside these suites. No network or wallet is required.
+
+## Contributing
+
+Report failures with the exact commit, Node version, minimal sanitized public fixture, reproduction command, expected and actual verdict, and method scope. Do not submit credentials, wallet private keys or private chat data. For security-sensitive findings, use GitHub's private vulnerability reporting if enabled; otherwise contact the maintainer privately before posting exploit details. Never assert a live chain verdict from caller-provided JSON. See [the audit record](https://justsayyo.xyz/control.html#activity/audit).
