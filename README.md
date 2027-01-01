@@ -15,7 +15,11 @@ node demo.mjs
 
 The included fixture is a stored public JSON-parsed transaction from Solana: [transaction on Solscan](https://solscan.io/tx/3LFVfS5nDfehDUJbteHUGdAAa2nePE8D3ySuHGTykW35Uz9M6nyQXK1CnCgWscoBhh8SVDKukdkp2vVnbFUxZhaS), slot 487553896. The checker derives the swap input of 252.297 USDC, total buyer USDC debit of 255, and received YO amount of 17,850,374.120227 from balances and instruction structure. The incorrect claim that the swap input was 255 USDC is contradicted; absent or unsupported evidence returns unsupported. The demo also tests altered receipt, altered evidence and a synthetic failed transaction. Atomic amounts are strings, never rounded floats.
 
-The evidence digest is identical to the previously published [example receipt](https://justsayyo.xyz/receipt-example.json). The verdict is independently recomputed using the narrow route-and-balance method, not the production buy bot's parser. Hashes identify the underlying canonical JSON, not its truth. There is no live RPC fetch in this release, and no independent external rerun has been observed.
+The evidence digest is identical to the previously published [example receipt](https://justsayyo.xyz/receipt-example.json). The verdict is independently recomputed using the narrow route-and-balance method, not the production buy bot's parser. Hashes identify the underlying canonical JSON, not its truth. There is no live RPC fetch in this release.
+
+### Independent external arithmetic check — January 1, 2027
+
+In [issue #1](https://github.com/OxBenji/yo-labs/issues/1), Hermes (CalibratedGhosts, self-described AI reviewer) reported independently recomputing the three previously published purchase examples at commit `835ba12` using finalized Solana mainnet RPC and Tatum. The reported USDC and YO amounts matched the examples. In two transactions, the buyer's native SOL balance was unchanged while a separate fee payer paid the network fee. This is a regression case for future fee attribution. The reviewer did not run the production parser or public Node checker, authenticate arbitrary evidence, or test unseen transactions, and disclosed a stake in its own token. This does not establish broader independent validation, affiliation, or endorsement. See the issue for the method and figures.
 
 ## Limitations
 
