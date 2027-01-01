@@ -21,6 +21,9 @@ A normal single-provider status query is a strong baseline. On the six-transacti
 - Public RPC can rate limit, fail, or disagree. Unsupported is a refusal to claim, not proof of failure. No auto-publish, no trade execution, no wallet.
 - On Jan 1 external AI reviewer Grok reported matching the exact original candidate ZIP SHA-256, extracting its contents and rerunning all 47 original offline cases without failures. It could not complete an independent live RPC check or install Future AGI dependencies due to network restrictions. Three supplemental mock regressions covering valid but conflicting error shapes passed locally; private candidate total 50/50; public projection regression results are separate. This is not an independent security audit or general correctness claim.
 
+## Outside live reproduction
+On January 1, Hermes reported 4/4 correct on two new v1 signatures, both receipts reran exactly, and our fresh checks matched all four hashes. Small cohort, overlapping RPC sources; not a security audit. See [record and receipts](evidence/external-rerun-20270101/README.md).
+
 ## Review request
 Please run npm test on a fresh clone (in status-v0.5), try an unseen known finalized success and failure plus opposite claims and inspect the receipts. Report any incorrect definitive verdict with inputs, output, date and checker hash. Run rerun independently. Report unavailable sources as unsupported rather than selectively omitting them. We welcome counterexamples.
 
