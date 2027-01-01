@@ -1,0 +1,2 @@
+# Receipt fingerprints and frozen evidence depend on exact LF bytes.
+status-v0.5/** text eol=lf
