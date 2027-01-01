@@ -1,0 +1,12 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {canonical} from './src/live-status.mjs';
+const read=f=>readFileSync(new URL(f,import.meta.url));
+const hash=b=>createHash('sha256').update(b).digest('hex');
+const j=f=>JSON.parse(read(f));
+test('immutable core file hashes',()=>{for(const line of read('CORE-SHA256.txt').toString().trim().split(/\r?\n/)){const [expected,file]=line.split(/\s+/);assert.equal(hash(read(file)),expected);}});
+test('cohort exists and is frozen, exactly 6 distinct labels with both statuses',()=>{const labels=j('evidence/labels.json');assert(read('evidence/labels.sha256').toString().startsWith(hash(read('evidence/labels.json'))+' '));assert.equal(labels.labels.length,6);assert.equal(new Set(labels.labels.map(l=>l.transactionId)).size,6);assert.equal(labels.labels.filter(l=>l.status==='failed').length,3);assert.equal(labels.labels.filter(l=>l.status==='succeeded').length,3);});
+test('recorded results cover both directions and recorded receipt integrity',()=>{const labels=j('evidence/labels.json').labels,result=j('evidence/results.json');assert.equal(result.labelSha256,hash(read('evidence/labels.json')));assert.equal(result.rows.length,12);assert.equal(new Set(result.rows.map(r=>r.claim.transactionId+'|'+r.claim.status)).size,12);for(const row of result.rows){const l=labels.find(x=>x.transactionId===row.claim.transactionId);assert(l);assert.equal(row.expected,row.claim.status===l.status?'verified':'contradicted');assert.equal(row.receipt.verdict,row.expected);assert.equal(row.receipt.observed,l.status);assert.equal(row.receipt.slot,l.slot);assert.equal(row.receipt.evidence.blockHash,l.blockHash);assert.equal(row.receipt.evidenceMode,'server_fetched');assert(row.receipt.evidence.sources.every(s=>s!==l.source));const {receiptSha256,...r}=row.receipt;assert.equal(receiptSha256,hash(canonical(r)));assert.equal(r.evidenceHash,hash(canonical(r.evidence)));}});
+test('ordinary RPC comparison is honestly reported',()=>{const b=j('evidence/basic-rpc-comparison.json');assert.equal(b.rows.length,12);assert.equal(b.summary.baselineCorrect,b.rows.filter(r=>r.expected===r.baselineVerdict).length);assert.equal(b.summary.yoCorrect,b.rows.filter(r=>r.expected===r.yoVerdict).length);});

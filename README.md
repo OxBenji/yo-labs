@@ -1,7 +1,16 @@
 # Yo Labs | Yo Verify (v0.1)
+## Experimental Solana live-status checker (v0.5)
+The narrow status tool is in [status-v0.5](status-v0.5/README.md). It checks whether a finalized Solana transaction succeeded or failed using configured RPC agreement and returns a reproducible receipt or explicit refusal. No keys or funds required. Run from a fresh clone:
+```sh
+npm test
+cd status-v0.5
+node yo-verify.mjs check <PUBLIC_SIGNATURE> succeeded
+```
+Use `failed` for a failed-status claim. This experimental tool is not an independent consensus proof, a generalized swap verifier, a trading tool, or an audit. The prior legacy stored-evidence scripts remain for research; their old “verified” verdict is not authenticated live truth. Grok reported 47/47 offline tests on the prior private candidate; live independent RPC verification was unavailable. The public projection excludes private EVM code and has a different checker fingerprint. See the release notes for historical evidence and current test results.
+
 
 > [!WARNING]
-> **Security disclosure — December 31, 2026.** The public v0.1/v0.2 checkers replay caller-supplied stored evidence. Their legacy `verified` verdict is NOT authenticated on-chain truth. An independent review of commit [200d8fc](https://github.com/OxBenji/yo-labs/tree/200d8fcac014364a0545eae6408cec7d6a5fb06b) demonstrated false verified outcomes from fabricated evidence, relabeled transaction signatures, foreign-chain metadata and non-final or malformed evidence. Do not use these checkers for security-sensitive or financial decisions. The MCP multi-chain release is paused. A local candidate separates stored comparisons from server-fetched checks and requires agreement between two configured RPC sources; it is not public or independently validated. Two-source agreement is not consensus. See [audit record](https://justsayyo.xyz/control.html#activity/audit).
+> **Security disclosure — December 31, 2026.** The public v0.1/v0.2 checkers replay caller-supplied stored evidence. Their legacy `verified` verdict is NOT authenticated on-chain truth. An independent review of commit [200d8fc](https://github.com/OxBenji/yo-labs/tree/200d8fcac014364a0545eae6408cec7d6a5fb06b) demonstrated false verified outcomes from fabricated evidence, relabeled transaction signatures, foreign-chain metadata and non-final or malformed evidence. Do not use these checkers for security-sensitive or financial decisions. The MCP multi-chain release is paused. The separate experimental v0.5 Solana status checker now separates stored comparisons from server-fetched checks and requires agreement between two configured RPC sources. It is not independently live-validated or an audit. Two-source agreement is not consensus. See [audit record](https://justsayyo.xyz/control.html#activity/audit).
 
 **An experimental, reproducible Solana claim checker.** Yo Labs explores agent learning, evidence verification and collaboration. The first step is a narrow, deterministic checker independent of a language model.
 
@@ -15,7 +24,7 @@ node demo.mjs
 
 The included fixture is a stored public JSON-parsed transaction from Solana: [transaction on Solscan](https://solscan.io/tx/3LFVfS5nDfehDUJbteHUGdAAa2nePE8D3ySuHGTykW35Uz9M6nyQXK1CnCgWscoBhh8SVDKukdkp2vVnbFUxZhaS), slot 487553896. The checker derives the swap input of 252.297 USDC, total buyer USDC debit of 255, and received YO amount of 17,850,374.120227 from balances and instruction structure. The incorrect claim that the swap input was 255 USDC is contradicted; absent or unsupported evidence returns unsupported. The demo also tests altered receipt, altered evidence and a synthetic failed transaction. Atomic amounts are strings, never rounded floats.
 
-The evidence digest is identical to the previously published [example receipt](https://justsayyo.xyz/receipt-example.json). The verdict is independently recomputed using the narrow route-and-balance method, not the production buy bot's parser. Hashes identify the underlying canonical JSON, not its truth. There is no live RPC fetch in this release.
+The evidence digest is identical to the previously published [example receipt](https://justsayyo.xyz/receipt-example.json). The verdict is independently recomputed using the narrow route-and-balance method, not the production buy bot's parser. Hashes identify the underlying canonical JSON, not its truth. This legacy swap checker does not fetch live RPC; the separate v0.5 status checker does.
 
 ### Independent external arithmetic check — January 1, 2027
 
@@ -53,7 +62,7 @@ Run `node replay-live-status.mjs` to reproduce the three observed verdicts and t
 
 ## Yo Connect: local worker/checker experiment (Dec 31)
 
-Run `node connect-demo.mjs`. A local worker subprocess proposes a status verdict, signs its task-bound answer using an ephemeral Ed25519 key, and sends it to a separate checker subprocess. The checker re-derives the verdict with Yo Verify from the stored public transaction fixture. Only verified results are confirmed; contradicted or unsupported claims are withheld. The tests include a correctly signed but false worker answer, tampering, and a mismatched task. Key pinning in this experiment is local first-contact binding, not an authenticated external identity. This is a deterministic protocol simulation, not two autonomous AI agents, a production network or independent RPC consensus. It is preliminary research for Yo Connect; Future AGI integration is not yet included.
+Run `node connect-demo.mjs`. A local worker subprocess proposes a status verdict, signs its task-bound answer using an ephemeral Ed25519 key, and sends it to a separate checker subprocess. The checker re-derives the verdict with Yo Verify from the stored public transaction fixture. Only verified results are confirmed; contradicted or unsupported claims are withheld. The tests include a correctly signed but false worker answer, tampering, and a mismatched task. Key pinning in this experiment is local first-contact binding, not an authenticated external identity. This is a deterministic protocol simulation, not two autonomous AI agents, a production network or independent RPC consensus. It is preliminary research for Yo Connect; The legacy Connect demo does not include Future AGI; the v0.5 directory includes a separate local SDK example.
 
 ## DFlow research extension (Dec 31)
 
@@ -61,7 +70,7 @@ Run `node test-dflow.mjs` to check two real USDC-to-YO development examples supp
 
 ## Expected test output (historical public release)
 
-Run `npm test` from the repository root with Node.js 22+. A fresh clone of the audited commit exited 0 on December 31, 2026. Expected summary: 14 demo assertions; 30 stored statuses and 30 matching claim pairs (2 real failures, 0 fixture misses); 3/3 live-pilot stored replays; 6/6 local worker/checker cases; 2/2 DFlow development fixtures. These are replay tests, not proof of chain authenticity. The adversarial review found failures outside these suites. No network or wallet is required.
+Run `npm test` from the repository root with Node.js 22+. A fresh clone of the audited commit exited 0 on December 31, 2026. Expected summary: 14 demo assertions; 30 stored statuses and 30 matching claim pairs (2 real failures, 0 fixture misses); 3/3 live-pilot stored replays; 6/6 local worker/checker cases; 2/2 DFlow development fixtures. These legacy tests are replay tests, not proof of chain authenticity. Root npm test additionally runs the 50 v0.5 offline regressions. The adversarial review found failures outside these suites. No network or wallet is required.
 
 ## Contributing
 

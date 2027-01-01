@@ -1,0 +1,13 @@
+archived receipt integrity (not live) pass
+malformed signature pass
+stored replay remains stored pass
+tampered receipt rejected pass
+{
+  mode: 'offline_only',
+  passed: 4,
+  inconclusive: 0,
+  failed: 0,
+  total: 4,
+  modelCalls: 0,
+  paidApiCostUsd: 0
+}

@@ -1,0 +1,63 @@
+
+> yo-verify-solana-status-review@0.5.0-rc.1 test
+> node test-fallback.mjs && node --test test-status-envelope.mjs test-evidence.mjs test-comparator-faults.mjs
+
+PASS healthy, no backup
+PASS A rate limited
+PASS B unavailable
+PASS both rate limited
+PASS wrong genesis not replaced
+PASS malformed evidence not replaced
+PASS non-final status not replaced
+PASS two primary disagree
+PASS backup disagrees
+PASS backup wrong genesis
+PASS backup quota exhausted
+PASS primary bad metadata and other unreachable
+PASS two primary valid but different error shapes
+PASS primary internal valid error disagreement
+PASS primary internal valid error disagreement plus transient other primary
+PASS HTTP 403 not replaced
+PASS rejects duplicate sources
+PASS rejects arbitrary provider
+PASS rejects fake fallback reason
+PASS rejects unknown replaced
+PASS rejects omitted provenance
+21/21 Solana fallback scenarios passed (synthetic signed wire, mock RPC).
+✔ healthy (9.920636ms)
+✔ primary status contradicts own transaction metadata (2.820989ms)
+✔ entire primary reports wrong network (0.887539ms)
+✔ primary missing block inclusion (1.883407ms)
+✔ primary altered wire bytes (1.642081ms)
+✔ one provider claims success but other consistently reports failure (1.920812ms)
+✔ immutable core file hashes (2.554406ms)
+✔ cohort exists and is frozen, exactly 6 distinct labels with both statuses (0.781492ms)
+✔ recorded results cover both directions and recorded receipt integrity (2.938532ms)
+✔ ordinary RPC comparison is honestly reported (0.417396ms)
+✔ live receipt is explicit and repeatable; fixed RPC queries (14.84784ms)
+✔ realistic signed v0 and v1 layouts; failed status claim (8.092581ms)
+✔ signature byte flipped is refused, no fallback (1.073993ms)
+✔ signed message byte flipped is refused, no fallback (1.266497ms)
+✔ v1 malformed layout is refused (0.966495ms)
+✔ signature mismatch refuses without backup (1.287047ms)
+✔ non-final refuses without backup (1.227219ms)
+✔ slot mismatch refuses without backup (1.125088ms)
+✔ error mismatch refuses without backup (0.954667ms)
+✔ missing block membership refuses without backup (1.335869ms)
+✔ wrong genesis refuses without backup (0.846849ms)
+✔ empty error array refuses without backup (0.686973ms)
+✔ empty error object refuses without backup (0.655005ms)
+✔ empty error string refuses without backup (0.524012ms)
+✔ live caller evidence and wrong chain are refused before transport (0.205382ms)
+✔ stored evidence cannot produce a live verdict or supply a rerun (1.049517ms)
+✔ rerun refetches claim only, detects tampering and unavailable source (6.010972ms)
+✔ transient-only fallback preserved; failed live never uses stored (252.560676ms)
+✔ CLI refuses extra args; explicit replay and exit code; stored rerun refused (362.193393ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 794.31751

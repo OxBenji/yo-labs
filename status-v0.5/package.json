@@ -1,0 +1,13 @@
+{
+  "name": "yo-verify-solana-status-review",
+  "version": "0.5.0-rc.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node test-fallback.mjs && node --test test-status-envelope.mjs test-evidence.mjs test-comparator-faults.mjs",
+    "check": "node yo-verify.mjs check"
+  }
+}

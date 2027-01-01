@@ -1,0 +1,10 @@
+{
+  "transactionId": "3FvaNBGtPQWbG1VkTQmf54ud5McYVJfzcy7HsL6KDsVSbgJPNj9XtLBGFeQeyV3RnGTZRbF9JwSEPyC7xRD3PfhB",
+  "status": "succeeded",
+  "error": null,
+  "blockHash": "GrFTG6MsyTBRSDddQHmdB6bAikUVDnmETc8vFkbg89CG",
+  "slot": 488744707,
+  "source": "https://solana-mainnet.gateway.tatum.io",
+  "version": 1,
+  "commitment": "finalized"
+}

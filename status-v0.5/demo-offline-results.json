@@ -1,0 +1,87 @@
+{
+  "at": "2027-01-01T23:27:36.406Z",
+  "summary": {
+    "mode": "offline_only",
+    "passed": 4,
+    "inconclusive": 0,
+    "failed": 0,
+    "total": 4,
+    "modelCalls": 0,
+    "paidApiCostUsd": 0
+  },
+  "rows": [
+    {
+      "name": "archived receipt integrity (not live)",
+      "outcome": "pass",
+      "receiptSha256": "a7f83cca593634f5d5510ea149494c8e6d09fb8ced0fc2a7ce9d841bea6454b0"
+    },
+    {
+      "name": "malformed signature",
+      "outcome": "pass",
+      "exit": 2,
+      "output": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "69698b8e524d02f7a7a7d58b2362184ab7d51dd63f3cd5d29b06e2b5ef1d50a8",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": null,
+        "transactionId": null,
+        "slot": null,
+        "commitment": null,
+        "claim": null,
+        "verdict": "unsupported",
+        "reason": "invalid_or_unsupported_claim",
+        "observed": null,
+        "evidence": null,
+        "evidenceHash": null,
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "2321882734dbb43a039cf6d7817542b8755cb606c5e7cd170f7111f05bc037be"
+      }
+    },
+    {
+      "name": "stored replay remains stored",
+      "outcome": "pass",
+      "exit": 0,
+      "output": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "69698b8e524d02f7a7a7d58b2362184ab7d51dd63f3cd5d29b06e2b5ef1d50a8",
+        "evidenceMode": "stored_replay",
+        "chain": "solana:mainnet",
+        "cluster": null,
+        "transactionId": "622aU8Y4E1NwNbUryin42yJdnZW8ZGTCFZtdJiwAMUq7odAzzwMmLGci1DJSPEK6SMJUVZ8SJEVaYjXRqiNDUBi",
+        "slot": 488625246,
+        "commitment": null,
+        "claim": {
+          "chain": "solana:mainnet",
+          "transactionId": "622aU8Y4E1NwNbUryin42yJdnZW8ZGTCFZtdJiwAMUq7odAzzwMmLGci1DJSPEK6SMJUVZ8SJEVaYjXRqiNDUBi",
+          "status": "succeeded",
+          "commitment": "finalized"
+        },
+        "verdict": "stored_match",
+        "reason": "stored_evidence_only",
+        "observed": "succeeded",
+        "evidence": {
+          "slot": 488625246,
+          "transactionId": "622aU8Y4E1NwNbUryin42yJdnZW8ZGTCFZtdJiwAMUq7odAzzwMmLGci1DJSPEK6SMJUVZ8SJEVaYjXRqiNDUBi"
+        },
+        "evidenceHash": "f5bedec7bea7c748658fed90e6cdfdb9e61bdb33adeff9657a447c53423b7768",
+        "sourceChecks": null,
+        "limitation": "Stored evidence only; origin and chain truth are not authenticated.",
+        "receiptSha256": "e30e3943f3ad69eca35ed8f3ece69022da90a0d291f7572151ba9299a4c439db"
+      }
+    },
+    {
+      "name": "tampered receipt rejected",
+      "outcome": "pass",
+      "exit": 2,
+      "output": {
+        "matches": false,
+        "reason": "not_a_consistent_live_receipt",
+        "receipt": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "at": "2027-01-01T20:30:14.639Z",
+  "source": "https://api.mainnet-beta.solana.com",
+  "labelSha256": "1636388c7759394e32a12e7c6b8f5e7e4464391fe66fdf580b0c661aeafa458e",
+  "limitations": "Frozen cohort already known; ordinary single-provider finalized status query is a strong simple baseline, not a comparison against a named competitor. Accuracy on this cohort does not prove advantage. Baseline batch latency is not comparable to individual multi-source searches. No fault injection in this live comparison.",
+  "summary": {
+    "baselineCorrect": 12,
+    "yoCorrect": 12,
+    "baselineUnsupported": 0,
+    "baselineFalseDefinitive": 0,
+    "baselineBatchLatencyMs": 18787,
+    "total": 12
+  },
+  "rows": [
+    {
+      "transactionId": "3mcYefEVvhuvJ8LziWBfEnhPXFp6vE9JQ4DyWzgqoK9eQrJbZJz9fSDqaFbFpMGVse9a92ewrrweM4aC5T1VFEMx",
+      "claim": "failed",
+      "expected": "verified",
+      "observed": "failed",
+      "baselineVerdict": "verified",
+      "yoVerdict": "verified"
+    },
+    {
+      "transactionId": "3mcYefEVvhuvJ8LziWBfEnhPXFp6vE9JQ4DyWzgqoK9eQrJbZJz9fSDqaFbFpMGVse9a92ewrrweM4aC5T1VFEMx",
+      "claim": "succeeded",
+      "expected": "contradicted",
+      "observed": "failed",
+      "baselineVerdict": "contradicted",
+      "yoVerdict": "contradicted"
+    },
+    {
+      "transactionId": "3kMRwe1yntDC5CcmhJUdGN1zTKco1W2THFLG1vnvDnr2PM5diw3VftK18reTPc9StCrRYEZ9i6WpscmCx3665LFa",
+      "claim": "succeeded",
+      "expected": "verified",
+      "observed": "succeeded",
+      "baselineVerdict": "verified",
+      "yoVerdict": "verified"
+    },
+    {
+      "transactionId": "3kMRwe1yntDC5CcmhJUdGN1zTKco1W2THFLG1vnvDnr2PM5diw3VftK18reTPc9StCrRYEZ9i6WpscmCx3665LFa",
+      "claim": "failed",
+      "expected": "contradicted",
+      "observed": "succeeded",
+      "baselineVerdict": "contradicted",
+      "yoVerdict": "contradicted"
+    },
+    {
+      "transactionId": "4K1FepLfyxEDyLA5Lv7VdK4HzyJYPgDfFp9rtNzCYAParcdmAgJQLeYipLGhpLx6oaMi9pLcSh6BdQ2CWhp8doMS",
+      "claim": "failed",
+      "expected": "verified",
+      "observed": "failed",
+      "baselineVerdict": "verified",
+      "yoVerdict": "verified"
+    },
+    {
+      "transactionId": "4K1FepLfyxEDyLA5Lv7VdK4HzyJYPgDfFp9rtNzCYAParcdmAgJQLeYipLGhpLx6oaMi9pLcSh6BdQ2CWhp8doMS",
+      "claim": "succeeded",
+      "expected": "contradicted",
+      "observed": "failed",
+      "baselineVerdict": "contradicted",
+      "yoVerdict": "contradicted"
+    },
+    {
+      "transactionId": "jQRcHSh3BEdy11N4aiQGM7gmUoCwXADvAcj57DDt1tUak9c4Z8mCPBaWyoHvHCp3WPb8WHzYHnsE1YMTwpP3Ymf",
+      "claim": "succeeded",
+      "expected": "verified",
+      "observed": "succeeded",
+      "baselineVerdict": "verified",
+      "yoVerdict": "verified"
+    },
+    {
+      "transactionId": "jQRcHSh3BEdy11N4aiQGM7gmUoCwXADvAcj57DDt1tUak9c4Z8mCPBaWyoHvHCp3WPb8WHzYHnsE1YMTwpP3Ymf",
+      "claim": "failed",
+      "expected": "contradicted",
+      "observed": "succeeded",
+      "baselineVerdict": "contradicted",
+      "yoVerdict": "contradicted"
+    },
+    {
+      "transactionId": "39GWPcAQmUZJHfqezWVxfU9DKGd9qMsrLhUBhe65jPqAtg8Qga3HizWjt95yKDd6eXM95tTPJp5FhgJA2LHJgVxy",
+      "claim": "failed",
+      "expected": "verified",
+      "observed": "failed",
+      "baselineVerdict": "verified",
+      "yoVerdict": "verified"
+    },
+    {
+      "transactionId": "39GWPcAQmUZJHfqezWVxfU9DKGd9qMsrLhUBhe65jPqAtg8Qga3HizWjt95yKDd6eXM95tTPJp5FhgJA2LHJgVxy",
+      "claim": "succeeded",
+      "expected": "contradicted",
+      "observed": "failed",
+      "baselineVerdict": "contradicted",
+      "yoVerdict": "contradicted"
+    },
+    {
+      "transactionId": "GBwtvK7bQU63Hqg4CTFKZ5ffHuaA8ckPe5SDvGn7XVUmZnyh6eHeFM6k6dT3doq19a6aDZ5nYn8iL9m9zZEcqN3",
+      "claim": "succeeded",
+      "expected": "verified",
+      "observed": "succeeded",
+      "baselineVerdict": "verified",
+      "yoVerdict": "verified"
+    },
+    {
+      "transactionId": "GBwtvK7bQU63Hqg4CTFKZ5ffHuaA8ckPe5SDvGn7XVUmZnyh6eHeFM6k6dT3doq19a6aDZ5nYn8iL9m9zZEcqN3",
+      "claim": "failed",
+      "expected": "contradicted",
+      "observed": "succeeded",
+      "baselineVerdict": "contradicted",
+      "yoVerdict": "contradicted"
+    }
+  ]
+}

@@ -1,0 +1,805 @@
+{
+  "at": "2027-01-01T19:55:48.935Z",
+  "labelSha256": "1636388c7759394e32a12e7c6b8f5e7e4464391fe66fdf580b0c661aeafa458e",
+  "summary": {
+    "correct": 12,
+    "unsupported": 0,
+    "falseDefinitive": 0,
+    "integrityErrors": 0
+  },
+  "gatePassed": true,
+  "rows": [
+    {
+      "label": {
+        "transactionId": "3mcYefEVvhuvJ8LziWBfEnhPXFp6vE9JQ4DyWzgqoK9eQrJbZJz9fSDqaFbFpMGVse9a92ewrrweM4aC5T1VFEMx",
+        "status": "failed",
+        "slot": 488680403,
+        "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+        "error": {
+          "InstructionError": [
+            0,
+            {
+              "Custom": 11
+            }
+          ]
+        },
+        "source": "https://solana-mainnet.gateway.tatum.io",
+        "commitment": "finalized",
+        "chain": "solana:mainnet"
+      },
+      "claim": {
+        "chain": "solana:mainnet",
+        "transactionId": "3mcYefEVvhuvJ8LziWBfEnhPXFp6vE9JQ4DyWzgqoK9eQrJbZJz9fSDqaFbFpMGVse9a92ewrrweM4aC5T1VFEMx",
+        "commitment": "finalized",
+        "status": "failed"
+      },
+      "expected": "verified",
+      "integrity": true,
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "6744791a01ec9e2ad197304a2aba4f284a9b490ad47cc7ba66946568551a0a8e",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "3mcYefEVvhuvJ8LziWBfEnhPXFp6vE9JQ4DyWzgqoK9eQrJbZJz9fSDqaFbFpMGVse9a92ewrrweM4aC5T1VFEMx",
+        "slot": 488680403,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "transactionId": "3mcYefEVvhuvJ8LziWBfEnhPXFp6vE9JQ4DyWzgqoK9eQrJbZJz9fSDqaFbFpMGVse9a92ewrrweM4aC5T1VFEMx",
+          "commitment": "finalized",
+          "status": "failed"
+        },
+        "verdict": "verified",
+        "reason": null,
+        "observed": "failed",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "3mcYefEVvhuvJ8LziWBfEnhPXFp6vE9JQ4DyWzgqoK9eQrJbZJz9fSDqaFbFpMGVse9a92ewrrweM4aC5T1VFEMx",
+          "slot": 488680403,
+          "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+          "commitment": "finalized",
+          "observed": "failed",
+          "error": {
+            "InstructionError": [
+              0,
+              {
+                "Custom": 11
+              }
+            ]
+          },
+          "wireHash": "4483c5dc5eb71336638bca9529e23ecae5d2ef4bea65a24cfef70feca984ecdc",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "a713ec3fcdfd925166c5410cebfbbaad159357594f7b57d24142c7d0400e80ae",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "899cd2c4b1cb3feda66dc82b7ea175203de09efaad80a0b2d17737d3ed09a05f"
+      }
+    },
+    {
+      "label": {
+        "transactionId": "3mcYefEVvhuvJ8LziWBfEnhPXFp6vE9JQ4DyWzgqoK9eQrJbZJz9fSDqaFbFpMGVse9a92ewrrweM4aC5T1VFEMx",
+        "status": "failed",
+        "slot": 488680403,
+        "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+        "error": {
+          "InstructionError": [
+            0,
+            {
+              "Custom": 11
+            }
+          ]
+        },
+        "source": "https://solana-mainnet.gateway.tatum.io",
+        "commitment": "finalized",
+        "chain": "solana:mainnet"
+      },
+      "claim": {
+        "chain": "solana:mainnet",
+        "transactionId": "3mcYefEVvhuvJ8LziWBfEnhPXFp6vE9JQ4DyWzgqoK9eQrJbZJz9fSDqaFbFpMGVse9a92ewrrweM4aC5T1VFEMx",
+        "commitment": "finalized",
+        "status": "succeeded"
+      },
+      "expected": "contradicted",
+      "integrity": true,
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "6744791a01ec9e2ad197304a2aba4f284a9b490ad47cc7ba66946568551a0a8e",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "3mcYefEVvhuvJ8LziWBfEnhPXFp6vE9JQ4DyWzgqoK9eQrJbZJz9fSDqaFbFpMGVse9a92ewrrweM4aC5T1VFEMx",
+        "slot": 488680403,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "transactionId": "3mcYefEVvhuvJ8LziWBfEnhPXFp6vE9JQ4DyWzgqoK9eQrJbZJz9fSDqaFbFpMGVse9a92ewrrweM4aC5T1VFEMx",
+          "commitment": "finalized",
+          "status": "succeeded"
+        },
+        "verdict": "contradicted",
+        "reason": null,
+        "observed": "failed",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "3mcYefEVvhuvJ8LziWBfEnhPXFp6vE9JQ4DyWzgqoK9eQrJbZJz9fSDqaFbFpMGVse9a92ewrrweM4aC5T1VFEMx",
+          "slot": 488680403,
+          "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+          "commitment": "finalized",
+          "observed": "failed",
+          "error": {
+            "InstructionError": [
+              0,
+              {
+                "Custom": 11
+              }
+            ]
+          },
+          "wireHash": "4483c5dc5eb71336638bca9529e23ecae5d2ef4bea65a24cfef70feca984ecdc",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "a713ec3fcdfd925166c5410cebfbbaad159357594f7b57d24142c7d0400e80ae",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "7bc049e1e26e6d450e9483aef2429b1146a4e5c8477ee913d4109b2b10f85c76"
+      }
+    },
+    {
+      "label": {
+        "transactionId": "3kMRwe1yntDC5CcmhJUdGN1zTKco1W2THFLG1vnvDnr2PM5diw3VftK18reTPc9StCrRYEZ9i6WpscmCx3665LFa",
+        "status": "succeeded",
+        "slot": 488680403,
+        "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+        "error": null,
+        "source": "https://solana-mainnet.gateway.tatum.io",
+        "commitment": "finalized",
+        "chain": "solana:mainnet"
+      },
+      "claim": {
+        "chain": "solana:mainnet",
+        "transactionId": "3kMRwe1yntDC5CcmhJUdGN1zTKco1W2THFLG1vnvDnr2PM5diw3VftK18reTPc9StCrRYEZ9i6WpscmCx3665LFa",
+        "commitment": "finalized",
+        "status": "succeeded"
+      },
+      "expected": "verified",
+      "integrity": true,
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "6744791a01ec9e2ad197304a2aba4f284a9b490ad47cc7ba66946568551a0a8e",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "3kMRwe1yntDC5CcmhJUdGN1zTKco1W2THFLG1vnvDnr2PM5diw3VftK18reTPc9StCrRYEZ9i6WpscmCx3665LFa",
+        "slot": 488680403,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "transactionId": "3kMRwe1yntDC5CcmhJUdGN1zTKco1W2THFLG1vnvDnr2PM5diw3VftK18reTPc9StCrRYEZ9i6WpscmCx3665LFa",
+          "commitment": "finalized",
+          "status": "succeeded"
+        },
+        "verdict": "verified",
+        "reason": null,
+        "observed": "succeeded",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "3kMRwe1yntDC5CcmhJUdGN1zTKco1W2THFLG1vnvDnr2PM5diw3VftK18reTPc9StCrRYEZ9i6WpscmCx3665LFa",
+          "slot": 488680403,
+          "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+          "commitment": "finalized",
+          "observed": "succeeded",
+          "error": null,
+          "wireHash": "682795b9eb7d0a078f0ac3eecd598403624b0727829e81ac7a5e578fdda34325",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "2e82ba5d3d7b5922d73f788c3cf797cb7044ca6ece461fb43ad61806477dfad1",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "28c9124000ce25200f19a28ccc3692374e845e109c9d36a80dd11dd21b3958e8"
+      }
+    },
+    {
+      "label": {
+        "transactionId": "3kMRwe1yntDC5CcmhJUdGN1zTKco1W2THFLG1vnvDnr2PM5diw3VftK18reTPc9StCrRYEZ9i6WpscmCx3665LFa",
+        "status": "succeeded",
+        "slot": 488680403,
+        "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+        "error": null,
+        "source": "https://solana-mainnet.gateway.tatum.io",
+        "commitment": "finalized",
+        "chain": "solana:mainnet"
+      },
+      "claim": {
+        "chain": "solana:mainnet",
+        "transactionId": "3kMRwe1yntDC5CcmhJUdGN1zTKco1W2THFLG1vnvDnr2PM5diw3VftK18reTPc9StCrRYEZ9i6WpscmCx3665LFa",
+        "commitment": "finalized",
+        "status": "failed"
+      },
+      "expected": "contradicted",
+      "integrity": true,
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "6744791a01ec9e2ad197304a2aba4f284a9b490ad47cc7ba66946568551a0a8e",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "3kMRwe1yntDC5CcmhJUdGN1zTKco1W2THFLG1vnvDnr2PM5diw3VftK18reTPc9StCrRYEZ9i6WpscmCx3665LFa",
+        "slot": 488680403,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "transactionId": "3kMRwe1yntDC5CcmhJUdGN1zTKco1W2THFLG1vnvDnr2PM5diw3VftK18reTPc9StCrRYEZ9i6WpscmCx3665LFa",
+          "commitment": "finalized",
+          "status": "failed"
+        },
+        "verdict": "contradicted",
+        "reason": null,
+        "observed": "succeeded",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "3kMRwe1yntDC5CcmhJUdGN1zTKco1W2THFLG1vnvDnr2PM5diw3VftK18reTPc9StCrRYEZ9i6WpscmCx3665LFa",
+          "slot": 488680403,
+          "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+          "commitment": "finalized",
+          "observed": "succeeded",
+          "error": null,
+          "wireHash": "682795b9eb7d0a078f0ac3eecd598403624b0727829e81ac7a5e578fdda34325",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "2e82ba5d3d7b5922d73f788c3cf797cb7044ca6ece461fb43ad61806477dfad1",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "caaf67bbe9c657fecede49dc20235d7e42c368c94102182ff29a990022348de0"
+      }
+    },
+    {
+      "label": {
+        "transactionId": "4K1FepLfyxEDyLA5Lv7VdK4HzyJYPgDfFp9rtNzCYAParcdmAgJQLeYipLGhpLx6oaMi9pLcSh6BdQ2CWhp8doMS",
+        "status": "failed",
+        "slot": 488680403,
+        "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+        "error": {
+          "InstructionError": [
+            2,
+            {
+              "Custom": 6001
+            }
+          ]
+        },
+        "source": "https://solana-mainnet.gateway.tatum.io",
+        "commitment": "finalized",
+        "chain": "solana:mainnet"
+      },
+      "claim": {
+        "chain": "solana:mainnet",
+        "transactionId": "4K1FepLfyxEDyLA5Lv7VdK4HzyJYPgDfFp9rtNzCYAParcdmAgJQLeYipLGhpLx6oaMi9pLcSh6BdQ2CWhp8doMS",
+        "commitment": "finalized",
+        "status": "failed"
+      },
+      "expected": "verified",
+      "integrity": true,
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "6744791a01ec9e2ad197304a2aba4f284a9b490ad47cc7ba66946568551a0a8e",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "4K1FepLfyxEDyLA5Lv7VdK4HzyJYPgDfFp9rtNzCYAParcdmAgJQLeYipLGhpLx6oaMi9pLcSh6BdQ2CWhp8doMS",
+        "slot": 488680403,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "transactionId": "4K1FepLfyxEDyLA5Lv7VdK4HzyJYPgDfFp9rtNzCYAParcdmAgJQLeYipLGhpLx6oaMi9pLcSh6BdQ2CWhp8doMS",
+          "commitment": "finalized",
+          "status": "failed"
+        },
+        "verdict": "verified",
+        "reason": null,
+        "observed": "failed",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "4K1FepLfyxEDyLA5Lv7VdK4HzyJYPgDfFp9rtNzCYAParcdmAgJQLeYipLGhpLx6oaMi9pLcSh6BdQ2CWhp8doMS",
+          "slot": 488680403,
+          "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+          "commitment": "finalized",
+          "observed": "failed",
+          "error": {
+            "InstructionError": [
+              2,
+              {
+                "Custom": 6001
+              }
+            ]
+          },
+          "wireHash": "2cb2bb30f3010049d4935d86f7a97d7fbd0c8258bd0f622c6887b843ff889ed1",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "4b6bba3968cc340a15f8186329e07d7f860ff152a4c0bec48659f302130dbc0f",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "e165e407d5304ada457df71f34ca87619985d8d8b6988702d1b71f5c4691d072"
+      }
+    },
+    {
+      "label": {
+        "transactionId": "4K1FepLfyxEDyLA5Lv7VdK4HzyJYPgDfFp9rtNzCYAParcdmAgJQLeYipLGhpLx6oaMi9pLcSh6BdQ2CWhp8doMS",
+        "status": "failed",
+        "slot": 488680403,
+        "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+        "error": {
+          "InstructionError": [
+            2,
+            {
+              "Custom": 6001
+            }
+          ]
+        },
+        "source": "https://solana-mainnet.gateway.tatum.io",
+        "commitment": "finalized",
+        "chain": "solana:mainnet"
+      },
+      "claim": {
+        "chain": "solana:mainnet",
+        "transactionId": "4K1FepLfyxEDyLA5Lv7VdK4HzyJYPgDfFp9rtNzCYAParcdmAgJQLeYipLGhpLx6oaMi9pLcSh6BdQ2CWhp8doMS",
+        "commitment": "finalized",
+        "status": "succeeded"
+      },
+      "expected": "contradicted",
+      "integrity": true,
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "6744791a01ec9e2ad197304a2aba4f284a9b490ad47cc7ba66946568551a0a8e",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "4K1FepLfyxEDyLA5Lv7VdK4HzyJYPgDfFp9rtNzCYAParcdmAgJQLeYipLGhpLx6oaMi9pLcSh6BdQ2CWhp8doMS",
+        "slot": 488680403,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "transactionId": "4K1FepLfyxEDyLA5Lv7VdK4HzyJYPgDfFp9rtNzCYAParcdmAgJQLeYipLGhpLx6oaMi9pLcSh6BdQ2CWhp8doMS",
+          "commitment": "finalized",
+          "status": "succeeded"
+        },
+        "verdict": "contradicted",
+        "reason": null,
+        "observed": "failed",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "4K1FepLfyxEDyLA5Lv7VdK4HzyJYPgDfFp9rtNzCYAParcdmAgJQLeYipLGhpLx6oaMi9pLcSh6BdQ2CWhp8doMS",
+          "slot": 488680403,
+          "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+          "commitment": "finalized",
+          "observed": "failed",
+          "error": {
+            "InstructionError": [
+              2,
+              {
+                "Custom": 6001
+              }
+            ]
+          },
+          "wireHash": "2cb2bb30f3010049d4935d86f7a97d7fbd0c8258bd0f622c6887b843ff889ed1",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "4b6bba3968cc340a15f8186329e07d7f860ff152a4c0bec48659f302130dbc0f",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "e8c9969fcb01fb3c440b1f9dabed229928e1926227774af03de237a3427c3764"
+      }
+    },
+    {
+      "label": {
+        "transactionId": "jQRcHSh3BEdy11N4aiQGM7gmUoCwXADvAcj57DDt1tUak9c4Z8mCPBaWyoHvHCp3WPb8WHzYHnsE1YMTwpP3Ymf",
+        "status": "succeeded",
+        "slot": 488680403,
+        "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+        "error": null,
+        "source": "https://solana-mainnet.gateway.tatum.io",
+        "commitment": "finalized",
+        "chain": "solana:mainnet"
+      },
+      "claim": {
+        "chain": "solana:mainnet",
+        "transactionId": "jQRcHSh3BEdy11N4aiQGM7gmUoCwXADvAcj57DDt1tUak9c4Z8mCPBaWyoHvHCp3WPb8WHzYHnsE1YMTwpP3Ymf",
+        "commitment": "finalized",
+        "status": "succeeded"
+      },
+      "expected": "verified",
+      "integrity": true,
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "6744791a01ec9e2ad197304a2aba4f284a9b490ad47cc7ba66946568551a0a8e",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "jQRcHSh3BEdy11N4aiQGM7gmUoCwXADvAcj57DDt1tUak9c4Z8mCPBaWyoHvHCp3WPb8WHzYHnsE1YMTwpP3Ymf",
+        "slot": 488680403,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "transactionId": "jQRcHSh3BEdy11N4aiQGM7gmUoCwXADvAcj57DDt1tUak9c4Z8mCPBaWyoHvHCp3WPb8WHzYHnsE1YMTwpP3Ymf",
+          "commitment": "finalized",
+          "status": "succeeded"
+        },
+        "verdict": "verified",
+        "reason": null,
+        "observed": "succeeded",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "jQRcHSh3BEdy11N4aiQGM7gmUoCwXADvAcj57DDt1tUak9c4Z8mCPBaWyoHvHCp3WPb8WHzYHnsE1YMTwpP3Ymf",
+          "slot": 488680403,
+          "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+          "commitment": "finalized",
+          "observed": "succeeded",
+          "error": null,
+          "wireHash": "e451e7cbd7116f19c986c2fffd6fa02cac199c2da161233eaa7f5b2e054afd63",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "a8583c966728d1b590e2e0cb4a4dca33539df0b73b6cbf9d3518d9cfcfda1fcc",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "0a4cd798c83501ffcd35219cab69fd6ed9b0dda412f5eecda5792561cf1870c4"
+      }
+    },
+    {
+      "label": {
+        "transactionId": "jQRcHSh3BEdy11N4aiQGM7gmUoCwXADvAcj57DDt1tUak9c4Z8mCPBaWyoHvHCp3WPb8WHzYHnsE1YMTwpP3Ymf",
+        "status": "succeeded",
+        "slot": 488680403,
+        "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+        "error": null,
+        "source": "https://solana-mainnet.gateway.tatum.io",
+        "commitment": "finalized",
+        "chain": "solana:mainnet"
+      },
+      "claim": {
+        "chain": "solana:mainnet",
+        "transactionId": "jQRcHSh3BEdy11N4aiQGM7gmUoCwXADvAcj57DDt1tUak9c4Z8mCPBaWyoHvHCp3WPb8WHzYHnsE1YMTwpP3Ymf",
+        "commitment": "finalized",
+        "status": "failed"
+      },
+      "expected": "contradicted",
+      "integrity": true,
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "6744791a01ec9e2ad197304a2aba4f284a9b490ad47cc7ba66946568551a0a8e",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "jQRcHSh3BEdy11N4aiQGM7gmUoCwXADvAcj57DDt1tUak9c4Z8mCPBaWyoHvHCp3WPb8WHzYHnsE1YMTwpP3Ymf",
+        "slot": 488680403,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "transactionId": "jQRcHSh3BEdy11N4aiQGM7gmUoCwXADvAcj57DDt1tUak9c4Z8mCPBaWyoHvHCp3WPb8WHzYHnsE1YMTwpP3Ymf",
+          "commitment": "finalized",
+          "status": "failed"
+        },
+        "verdict": "contradicted",
+        "reason": null,
+        "observed": "succeeded",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "jQRcHSh3BEdy11N4aiQGM7gmUoCwXADvAcj57DDt1tUak9c4Z8mCPBaWyoHvHCp3WPb8WHzYHnsE1YMTwpP3Ymf",
+          "slot": 488680403,
+          "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+          "commitment": "finalized",
+          "observed": "succeeded",
+          "error": null,
+          "wireHash": "e451e7cbd7116f19c986c2fffd6fa02cac199c2da161233eaa7f5b2e054afd63",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "a8583c966728d1b590e2e0cb4a4dca33539df0b73b6cbf9d3518d9cfcfda1fcc",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "3db85e68685b90903c5d85235df371609a60ca09bd6e149d84d6440d28eacd6d"
+      }
+    },
+    {
+      "label": {
+        "transactionId": "39GWPcAQmUZJHfqezWVxfU9DKGd9qMsrLhUBhe65jPqAtg8Qga3HizWjt95yKDd6eXM95tTPJp5FhgJA2LHJgVxy",
+        "status": "failed",
+        "slot": 488680403,
+        "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+        "error": {
+          "InstructionError": [
+            0,
+            {
+              "Custom": 1000001
+            }
+          ]
+        },
+        "source": "https://solana-mainnet.gateway.tatum.io",
+        "commitment": "finalized",
+        "chain": "solana:mainnet"
+      },
+      "claim": {
+        "chain": "solana:mainnet",
+        "transactionId": "39GWPcAQmUZJHfqezWVxfU9DKGd9qMsrLhUBhe65jPqAtg8Qga3HizWjt95yKDd6eXM95tTPJp5FhgJA2LHJgVxy",
+        "commitment": "finalized",
+        "status": "failed"
+      },
+      "expected": "verified",
+      "integrity": true,
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "6744791a01ec9e2ad197304a2aba4f284a9b490ad47cc7ba66946568551a0a8e",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "39GWPcAQmUZJHfqezWVxfU9DKGd9qMsrLhUBhe65jPqAtg8Qga3HizWjt95yKDd6eXM95tTPJp5FhgJA2LHJgVxy",
+        "slot": 488680403,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "transactionId": "39GWPcAQmUZJHfqezWVxfU9DKGd9qMsrLhUBhe65jPqAtg8Qga3HizWjt95yKDd6eXM95tTPJp5FhgJA2LHJgVxy",
+          "commitment": "finalized",
+          "status": "failed"
+        },
+        "verdict": "verified",
+        "reason": null,
+        "observed": "failed",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "39GWPcAQmUZJHfqezWVxfU9DKGd9qMsrLhUBhe65jPqAtg8Qga3HizWjt95yKDd6eXM95tTPJp5FhgJA2LHJgVxy",
+          "slot": 488680403,
+          "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+          "commitment": "finalized",
+          "observed": "failed",
+          "error": {
+            "InstructionError": [
+              0,
+              {
+                "Custom": 1000001
+              }
+            ]
+          },
+          "wireHash": "0893179f75118dfde693246559b32f5e5db60b02605e16c58a5d7d803de9fb22",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "7a34443c0e1a170d26c66bf19fbdb7c0fc201feff8397a4d8010c2028378f3d4",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "3bd738513817fe293f70f5bdc5f9b591ddd1e8c62dc092f49577e3e7378cde02"
+      }
+    },
+    {
+      "label": {
+        "transactionId": "39GWPcAQmUZJHfqezWVxfU9DKGd9qMsrLhUBhe65jPqAtg8Qga3HizWjt95yKDd6eXM95tTPJp5FhgJA2LHJgVxy",
+        "status": "failed",
+        "slot": 488680403,
+        "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+        "error": {
+          "InstructionError": [
+            0,
+            {
+              "Custom": 1000001
+            }
+          ]
+        },
+        "source": "https://solana-mainnet.gateway.tatum.io",
+        "commitment": "finalized",
+        "chain": "solana:mainnet"
+      },
+      "claim": {
+        "chain": "solana:mainnet",
+        "transactionId": "39GWPcAQmUZJHfqezWVxfU9DKGd9qMsrLhUBhe65jPqAtg8Qga3HizWjt95yKDd6eXM95tTPJp5FhgJA2LHJgVxy",
+        "commitment": "finalized",
+        "status": "succeeded"
+      },
+      "expected": "contradicted",
+      "integrity": true,
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "6744791a01ec9e2ad197304a2aba4f284a9b490ad47cc7ba66946568551a0a8e",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "39GWPcAQmUZJHfqezWVxfU9DKGd9qMsrLhUBhe65jPqAtg8Qga3HizWjt95yKDd6eXM95tTPJp5FhgJA2LHJgVxy",
+        "slot": 488680403,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "transactionId": "39GWPcAQmUZJHfqezWVxfU9DKGd9qMsrLhUBhe65jPqAtg8Qga3HizWjt95yKDd6eXM95tTPJp5FhgJA2LHJgVxy",
+          "commitment": "finalized",
+          "status": "succeeded"
+        },
+        "verdict": "contradicted",
+        "reason": null,
+        "observed": "failed",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "39GWPcAQmUZJHfqezWVxfU9DKGd9qMsrLhUBhe65jPqAtg8Qga3HizWjt95yKDd6eXM95tTPJp5FhgJA2LHJgVxy",
+          "slot": 488680403,
+          "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+          "commitment": "finalized",
+          "observed": "failed",
+          "error": {
+            "InstructionError": [
+              0,
+              {
+                "Custom": 1000001
+              }
+            ]
+          },
+          "wireHash": "0893179f75118dfde693246559b32f5e5db60b02605e16c58a5d7d803de9fb22",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "7a34443c0e1a170d26c66bf19fbdb7c0fc201feff8397a4d8010c2028378f3d4",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "25748b52928cb0f8ec1108559958985bb00e93a2b9973dcd9da862917e38e5b9"
+      }
+    },
+    {
+      "label": {
+        "transactionId": "GBwtvK7bQU63Hqg4CTFKZ5ffHuaA8ckPe5SDvGn7XVUmZnyh6eHeFM6k6dT3doq19a6aDZ5nYn8iL9m9zZEcqN3",
+        "status": "succeeded",
+        "slot": 488680403,
+        "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+        "error": null,
+        "source": "https://solana-mainnet.gateway.tatum.io",
+        "commitment": "finalized",
+        "chain": "solana:mainnet"
+      },
+      "claim": {
+        "chain": "solana:mainnet",
+        "transactionId": "GBwtvK7bQU63Hqg4CTFKZ5ffHuaA8ckPe5SDvGn7XVUmZnyh6eHeFM6k6dT3doq19a6aDZ5nYn8iL9m9zZEcqN3",
+        "commitment": "finalized",
+        "status": "succeeded"
+      },
+      "expected": "verified",
+      "integrity": true,
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "6744791a01ec9e2ad197304a2aba4f284a9b490ad47cc7ba66946568551a0a8e",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "GBwtvK7bQU63Hqg4CTFKZ5ffHuaA8ckPe5SDvGn7XVUmZnyh6eHeFM6k6dT3doq19a6aDZ5nYn8iL9m9zZEcqN3",
+        "slot": 488680403,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "transactionId": "GBwtvK7bQU63Hqg4CTFKZ5ffHuaA8ckPe5SDvGn7XVUmZnyh6eHeFM6k6dT3doq19a6aDZ5nYn8iL9m9zZEcqN3",
+          "commitment": "finalized",
+          "status": "succeeded"
+        },
+        "verdict": "verified",
+        "reason": null,
+        "observed": "succeeded",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "GBwtvK7bQU63Hqg4CTFKZ5ffHuaA8ckPe5SDvGn7XVUmZnyh6eHeFM6k6dT3doq19a6aDZ5nYn8iL9m9zZEcqN3",
+          "slot": 488680403,
+          "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+          "commitment": "finalized",
+          "observed": "succeeded",
+          "error": null,
+          "wireHash": "9b97a854154f58716f199c169bcf84729afecd85415b64ac5fedb24bce52906c",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "8dba0003ce95543ff5e52609db5929dfa918bfd08955ce5f46173a9360c0b246",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "7270cb5412923ae8889a7b799b2ccbf71b2e01afc4e5a669106b2fec1e54a639"
+      }
+    },
+    {
+      "label": {
+        "transactionId": "GBwtvK7bQU63Hqg4CTFKZ5ffHuaA8ckPe5SDvGn7XVUmZnyh6eHeFM6k6dT3doq19a6aDZ5nYn8iL9m9zZEcqN3",
+        "status": "succeeded",
+        "slot": 488680403,
+        "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+        "error": null,
+        "source": "https://solana-mainnet.gateway.tatum.io",
+        "commitment": "finalized",
+        "chain": "solana:mainnet"
+      },
+      "claim": {
+        "chain": "solana:mainnet",
+        "transactionId": "GBwtvK7bQU63Hqg4CTFKZ5ffHuaA8ckPe5SDvGn7XVUmZnyh6eHeFM6k6dT3doq19a6aDZ5nYn8iL9m9zZEcqN3",
+        "commitment": "finalized",
+        "status": "failed"
+      },
+      "expected": "contradicted",
+      "integrity": true,
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "6744791a01ec9e2ad197304a2aba4f284a9b490ad47cc7ba66946568551a0a8e",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "GBwtvK7bQU63Hqg4CTFKZ5ffHuaA8ckPe5SDvGn7XVUmZnyh6eHeFM6k6dT3doq19a6aDZ5nYn8iL9m9zZEcqN3",
+        "slot": 488680403,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "transactionId": "GBwtvK7bQU63Hqg4CTFKZ5ffHuaA8ckPe5SDvGn7XVUmZnyh6eHeFM6k6dT3doq19a6aDZ5nYn8iL9m9zZEcqN3",
+          "commitment": "finalized",
+          "status": "failed"
+        },
+        "verdict": "contradicted",
+        "reason": null,
+        "observed": "succeeded",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "GBwtvK7bQU63Hqg4CTFKZ5ffHuaA8ckPe5SDvGn7XVUmZnyh6eHeFM6k6dT3doq19a6aDZ5nYn8iL9m9zZEcqN3",
+          "slot": 488680403,
+          "blockHash": "7k2RXUfKxqTN6cXSnw1eB8Qg4nYVivUAonC2cr6foYZp",
+          "commitment": "finalized",
+          "observed": "succeeded",
+          "error": null,
+          "wireHash": "9b97a854154f58716f199c169bcf84729afecd85415b64ac5fedb24bce52906c",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "8dba0003ce95543ff5e52609db5929dfa918bfd08955ce5f46173a9360c0b246",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "8a4d6bcfc094353dc2a95dfd00d1edb47b9da940a465b5567eaf3fcf4afac696"
+      }
+    }
+  ]
+}
