@@ -7,7 +7,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "test": "node test-fallback.mjs && node --test test-status-envelope.mjs test-evidence.mjs test-comparator-faults.mjs",
+    "test": "node test-fallback.mjs && node --test test-status-envelope.mjs test-evidence.mjs test-comparator-faults.mjs test-adversarial-expanded.mjs",
     "check": "node yo-verify.mjs check"
   }
 }

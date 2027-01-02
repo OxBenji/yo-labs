@@ -46,3 +46,6 @@ The local Future AGI integration now also has an isolated, paid-model tool-use p
 
 ### Optional MCP integration
 [Local MCP tool](mcp-local/README.md) uses the native checker with one read-only stdio tool. No model key, wallet, or hosted service is needed. The SDK client passed all 15 combined checks; no independent agent adoption is established.
+
+### Expanded adversarial regression suite (Jan 1)
+`npm test` now includes 50 additional deterministic adversarial cases, taking the v0.5 suite from 50 to 100 scenarios/assertions. The new cases cover malformed claim fields before any transport, twelve source faults tested against both configured primary endpoints, and rehashed but inconsistent receipt attacks. All 50 new cases passed; no live RPC or model calls are part of this new suite. This is additional mock coverage, not 50 independent live transactions or an external security audit. The native checker code and hash are unchanged.
