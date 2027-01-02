@@ -6,7 +6,7 @@ npm test
 cd status-v0.5
 node yo-verify.mjs check <PUBLIC_SIGNATURE> succeeded
 ```
-Use `failed` for a failed-status claim. This experimental tool is not an independent consensus proof, a generalized swap verifier, a trading tool, or an audit. The prior legacy stored-evidence scripts remain for research; their old “verified” verdict is not authenticated live truth. Grok reported 47/47 offline tests on the prior private candidate; live independent RPC verification was unavailable. Hermes subsequently reported 4/4 live claim checks on two fresh Solana v1 signatures; our rerun matched all four receipt hashes. See [external reproduction](status-v0.5/evidence/external-rerun-20270101/README.md). The public projection excludes private EVM code and has a different checker fingerprint. See the release notes for historical evidence and current test results.
+Use `failed` for a failed-status claim. For the full integrated reviewer workflow, run `npm run release:check` from the repository root; add `-- --live` to repeat the keyless live checks. See [release checklist](status-v0.5/RELEASE-CHECK.md). This experimental tool is not an independent consensus proof, a generalized swap verifier, a trading tool, or an audit. The prior legacy stored-evidence scripts remain for research; their old “verified” verdict is not authenticated live truth. Grok reported 47/47 offline tests on the prior private candidate; live independent RPC verification was unavailable. Hermes subsequently reported 4/4 live claim checks on two fresh Solana v1 signatures; our rerun matched all four receipt hashes. See [external reproduction](status-v0.5/evidence/external-rerun-20270101/README.md). The public projection excludes private EVM code and has a different checker fingerprint. See the release notes for historical evidence and current test results.
 
 
 > [!WARNING]
@@ -70,7 +70,7 @@ Run `node test-dflow.mjs` to check two real USDC-to-YO development examples supp
 
 ## Expected test output (historical public release)
 
-Run `npm test` from the repository root with Node.js 22+. A fresh clone of the audited commit exited 0 on December 31, 2026. Expected summary: 14 demo assertions; 30 stored statuses and 30 matching claim pairs (2 real failures, 0 fixture misses); 3/3 live-pilot stored replays; 6/6 local worker/checker cases; 2/2 DFlow development fixtures. These legacy tests are replay tests, not proof of chain authenticity. Root npm test additionally runs the 50 v0.5 offline regressions. The adversarial review found failures outside these suites. No network or wallet is required.
+Run `npm test` from the repository root with Node.js 22+. A fresh clone of the audited commit exited 0 on December 31, 2026. Expected summary: 14 demo assertions; 30 stored statuses and 30 matching claim pairs (2 real failures, 0 fixture misses); 3/3 live-pilot stored replays; 6/6 local worker/checker cases; 2/2 DFlow development fixtures. These legacy tests are replay tests, not proof of chain authenticity. Root npm test additionally runs 100 v0.5 offline regression scenarios (21 fallback checks and 79 Node test cases). The adversarial review found failures outside these suites. No network or wallet is required.
 
 ## Contributing
 
