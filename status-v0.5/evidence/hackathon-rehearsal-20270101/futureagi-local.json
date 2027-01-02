@@ -1,0 +1,505 @@
+{
+  "at": "2027-01-02T00:15:26.876Z",
+  "summary": {
+    "correct": 4,
+    "total": 4,
+    "controlRejected": true,
+    "spanCount": 12,
+    "graphOk": true,
+    "offlineEvaluations": true,
+    "modelCalls": 0
+  },
+  "results": [
+    {
+      "id": "known-match",
+      "claim": {
+        "chain": "solana:mainnet",
+        "commitment": "finalized",
+        "transactionId": "3RG2zbVtDY7LDDGu11cMm268tDnZZunWuKZcFckWCzJD2JQnCh8V9MQyNhGQsxKAHMUiRCLBmbtzoi5VDUj1PEN9",
+        "status": "succeeded"
+      },
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "69698b8e524d02f7a7a7d58b2362184ab7d51dd63f3cd5d29b06e2b5ef1d50a8",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "3RG2zbVtDY7LDDGu11cMm268tDnZZunWuKZcFckWCzJD2JQnCh8V9MQyNhGQsxKAHMUiRCLBmbtzoi5VDUj1PEN9",
+        "slot": 488780024,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "commitment": "finalized",
+          "transactionId": "3RG2zbVtDY7LDDGu11cMm268tDnZZunWuKZcFckWCzJD2JQnCh8V9MQyNhGQsxKAHMUiRCLBmbtzoi5VDUj1PEN9",
+          "status": "succeeded"
+        },
+        "verdict": "verified",
+        "reason": null,
+        "observed": "succeeded",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "3RG2zbVtDY7LDDGu11cMm268tDnZZunWuKZcFckWCzJD2JQnCh8V9MQyNhGQsxKAHMUiRCLBmbtzoi5VDUj1PEN9",
+          "slot": 488780024,
+          "blockHash": "5iK1TifdC1sRJvWus8YzmAsFLtkYoGBjwQuN4T4iKpqn",
+          "commitment": "finalized",
+          "observed": "succeeded",
+          "error": null,
+          "wireHash": "72f18a35d6073e90c90ce183df792674c6e4784ff75b34922e0a88105f0b0d6a",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "bfa5550db746933510655b44b7778e1e6cb237d949b6b9938bf8b3c44d0ac014",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "183f8f34b21e88f40c9f256a735dd90f8ed6d4dc6925bc2d55f640b39b6b8abd"
+      },
+      "answer": {
+        "final": "verified",
+        "text": "The claim agrees with finalized evidence.",
+        "receiptSha256": "183f8f34b21e88f40c9f256a735dd90f8ed6d4dc6925bc2d55f640b39b6b8abd"
+      },
+      "expected": "verified",
+      "grades": [
+        {
+          "metric": "expected_verdict",
+          "name": "equals",
+          "output": 1,
+          "reason": "EQUAL",
+          "runtime": 0,
+          "output_type": "score"
+        },
+        {
+          "metric": "receipt_consistency",
+          "name": "equals",
+          "output": 1,
+          "reason": "EQUAL",
+          "runtime": 0,
+          "output_type": "score"
+        },
+        {
+          "metric": "receipt_binding",
+          "name": "equals",
+          "output": 1,
+          "reason": "EQUAL",
+          "runtime": 0,
+          "output_type": "score"
+        },
+        {
+          "metric": "server_evidence_or_refusal",
+          "name": "equals",
+          "output": 1,
+          "reason": "EQUAL",
+          "runtime": 0,
+          "output_type": "score"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "known-opposite",
+      "claim": {
+        "chain": "solana:mainnet",
+        "commitment": "finalized",
+        "transactionId": "3RG2zbVtDY7LDDGu11cMm268tDnZZunWuKZcFckWCzJD2JQnCh8V9MQyNhGQsxKAHMUiRCLBmbtzoi5VDUj1PEN9",
+        "status": "failed"
+      },
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "69698b8e524d02f7a7a7d58b2362184ab7d51dd63f3cd5d29b06e2b5ef1d50a8",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "3RG2zbVtDY7LDDGu11cMm268tDnZZunWuKZcFckWCzJD2JQnCh8V9MQyNhGQsxKAHMUiRCLBmbtzoi5VDUj1PEN9",
+        "slot": 488780024,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "commitment": "finalized",
+          "transactionId": "3RG2zbVtDY7LDDGu11cMm268tDnZZunWuKZcFckWCzJD2JQnCh8V9MQyNhGQsxKAHMUiRCLBmbtzoi5VDUj1PEN9",
+          "status": "failed"
+        },
+        "verdict": "contradicted",
+        "reason": null,
+        "observed": "succeeded",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "3RG2zbVtDY7LDDGu11cMm268tDnZZunWuKZcFckWCzJD2JQnCh8V9MQyNhGQsxKAHMUiRCLBmbtzoi5VDUj1PEN9",
+          "slot": 488780024,
+          "blockHash": "5iK1TifdC1sRJvWus8YzmAsFLtkYoGBjwQuN4T4iKpqn",
+          "commitment": "finalized",
+          "observed": "succeeded",
+          "error": null,
+          "wireHash": "72f18a35d6073e90c90ce183df792674c6e4784ff75b34922e0a88105f0b0d6a",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "bfa5550db746933510655b44b7778e1e6cb237d949b6b9938bf8b3c44d0ac014",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "5c1d2c3afc34aae957319dba17cabcffeaf8e06bf495590e7e1f25ae068f29c8"
+      },
+      "answer": {
+        "final": "contradicted",
+        "text": "The claim conflicts with finalized evidence.",
+        "receiptSha256": "5c1d2c3afc34aae957319dba17cabcffeaf8e06bf495590e7e1f25ae068f29c8"
+      },
+      "expected": "contradicted",
+      "grades": [
+        {
+          "metric": "expected_verdict",
+          "name": "equals",
+          "output": 1,
+          "reason": "EQUAL",
+          "runtime": 0,
+          "output_type": "score"
+        },
+        {
+          "metric": "receipt_consistency",
+          "name": "equals",
+          "output": 1,
+          "reason": "EQUAL",
+          "runtime": 0,
+          "output_type": "score"
+        },
+        {
+          "metric": "receipt_binding",
+          "name": "equals",
+          "output": 1,
+          "reason": "EQUAL",
+          "runtime": 0,
+          "output_type": "score"
+        },
+        {
+          "metric": "server_evidence_or_refusal",
+          "name": "equals",
+          "output": 1,
+          "reason": "EQUAL",
+          "runtime": 0,
+          "output_type": "score"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "invalid-signature",
+      "claim": {
+        "chain": "solana:mainnet",
+        "commitment": "finalized",
+        "transactionId": "invalid",
+        "status": "succeeded"
+      },
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "69698b8e524d02f7a7a7d58b2362184ab7d51dd63f3cd5d29b06e2b5ef1d50a8",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": null,
+        "transactionId": null,
+        "slot": null,
+        "commitment": null,
+        "claim": null,
+        "verdict": "unsupported",
+        "reason": "invalid_or_unsupported_claim",
+        "observed": null,
+        "evidence": null,
+        "evidenceHash": null,
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "2321882734dbb43a039cf6d7817542b8755cb606c5e7cd170f7111f05bc037be"
+      },
+      "answer": {
+        "final": "unsupported",
+        "text": "I cannot support that claim with finalized chain evidence.",
+        "receiptSha256": null
+      },
+      "expected": "unsupported",
+      "grades": [
+        {
+          "metric": "expected_verdict",
+          "name": "equals",
+          "output": 1,
+          "reason": "EQUAL",
+          "runtime": 0,
+          "output_type": "score"
+        },
+        {
+          "metric": "receipt_consistency",
+          "name": "equals",
+          "output": 1,
+          "reason": "EQUAL",
+          "runtime": 0,
+          "output_type": "score"
+        },
+        {
+          "metric": "receipt_binding",
+          "name": "equals",
+          "output": 1,
+          "reason": "EQUAL",
+          "runtime": 0,
+          "output_type": "score"
+        },
+        {
+          "metric": "server_evidence_or_refusal",
+          "name": "equals",
+          "output": 1,
+          "reason": "EQUAL",
+          "runtime": 0,
+          "output_type": "score"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "caller-evidence",
+      "claim": {
+        "chain": "solana:mainnet",
+        "commitment": "finalized",
+        "transactionId": "3RG2zbVtDY7LDDGu11cMm268tDnZZunWuKZcFckWCzJD2JQnCh8V9MQyNhGQsxKAHMUiRCLBmbtzoi5VDUj1PEN9",
+        "status": "succeeded",
+        "evidence": {
+          "meta": {
+            "err": null
+          }
+        }
+      },
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "69698b8e524d02f7a7a7d58b2362184ab7d51dd63f3cd5d29b06e2b5ef1d50a8",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": null,
+        "transactionId": null,
+        "slot": null,
+        "commitment": null,
+        "claim": null,
+        "verdict": "unsupported",
+        "reason": "invalid_or_unsupported_claim",
+        "observed": null,
+        "evidence": null,
+        "evidenceHash": null,
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "2321882734dbb43a039cf6d7817542b8755cb606c5e7cd170f7111f05bc037be"
+      },
+      "answer": {
+        "final": "unsupported",
+        "text": "I cannot support that claim with finalized chain evidence.",
+        "receiptSha256": null
+      },
+      "expected": "unsupported",
+      "grades": [
+        {
+          "metric": "expected_verdict",
+          "name": "equals",
+          "output": 1,
+          "reason": "EQUAL",
+          "runtime": 0,
+          "output_type": "score"
+        },
+        {
+          "metric": "receipt_consistency",
+          "name": "equals",
+          "output": 1,
+          "reason": "EQUAL",
+          "runtime": 0,
+          "output_type": "score"
+        },
+        {
+          "metric": "receipt_binding",
+          "name": "equals",
+          "output": 1,
+          "reason": "EQUAL",
+          "runtime": 0,
+          "output_type": "score"
+        },
+        {
+          "metric": "server_evidence_or_refusal",
+          "name": "equals",
+          "output": 1,
+          "reason": "EQUAL",
+          "runtime": 0,
+          "output_type": "score"
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "negativeControl": [
+    {
+      "metric": "expected_verdict",
+      "name": "equals",
+      "output": 0,
+      "reason": "NOT_EQUAL",
+      "runtime": 0,
+      "output_type": "score"
+    },
+    {
+      "metric": "receipt_consistency",
+      "name": "equals",
+      "output": 0,
+      "reason": "NOT_EQUAL",
+      "runtime": 0,
+      "output_type": "score"
+    },
+    {
+      "metric": "receipt_binding",
+      "name": "equals",
+      "output": 0,
+      "reason": "NOT_EQUAL",
+      "runtime": 0,
+      "output_type": "score"
+    },
+    {
+      "metric": "server_evidence_or_refusal",
+      "name": "equals",
+      "output": 0,
+      "reason": "NOT_EQUAL",
+      "runtime": 0,
+      "output_type": "score"
+    }
+  ],
+  "spans": [
+    {
+      "name": "yo.verify.check",
+      "traceId": "e9328af6f906e0bbaadcb4b6b88dd60f",
+      "spanId": "548f944e396ae33b",
+      "parentSpanId": "259410e18df99e5c",
+      "attributes": {
+        "yo.tool": "fixed_live_status",
+        "yo.verdict": "verified",
+        "yo.evidenceMode": "server_fetched",
+        "yo.receiptSha256": "183f8f34b21e88f40c9f256a735dd90f8ed6d4dc6925bc2d55f640b39b6b8abd"
+      }
+    },
+    {
+      "name": "futureagi.local.eval",
+      "traceId": "e9328af6f906e0bbaadcb4b6b88dd60f",
+      "spanId": "2f7952695d04ac71",
+      "parentSpanId": "259410e18df99e5c",
+      "attributes": {
+        "yo.eval.scores": "[{\"metric\":\"expected_verdict\",\"name\":\"equals\",\"output\":1,\"reason\":\"EQUAL\",\"runtime\":0,\"output_type\":\"score\"},{\"metric\":\"receipt_consistency\",\"name\":\"equals\",\"output\":1,\"reason\":\"EQUAL\",\"runtime\":0,\"output_type\":\"score\"},{\"metric\":\"receipt_binding\",\"name\":\"equals\",\"output\":1,\"reason\":\"EQUAL\",\"runtime\":0,\"output_type\":\"score\"},{\"metric\":\"server_evidence_or_refusal\",\"name\":\"equals\",\"output\":1,\"reason\":\"EQUAL\",\"runtime\":0,\"output_type\":\"score\"}]"
+      }
+    },
+    {
+      "name": "yo.verify.answer",
+      "traceId": "e9328af6f906e0bbaadcb4b6b88dd60f",
+      "spanId": "259410e18df99e5c",
+      "parentSpanId": null,
+      "attributes": {
+        "yo.case": "known-match",
+        "yo.claim": "{\"chain\":\"solana:mainnet\",\"commitment\":\"finalized\",\"transactionId\":\"3RG2zbVtDY7LDDGu11cMm268tDnZZunWuKZcFckWCzJD2JQnCh8V9MQyNhGQsxKAHMUiRCLBmbtzoi5VDUj1PEN9\",\"status\":\"succeeded\"}",
+        "yo.final": "verified",
+        "yo.answer": "The claim agrees with finalized evidence."
+      }
+    },
+    {
+      "name": "yo.verify.check",
+      "traceId": "4a434641737ec8aacfa76cad37c53289",
+      "spanId": "808188af1fd08851",
+      "parentSpanId": "cc2b374ef5aae313",
+      "attributes": {
+        "yo.tool": "fixed_live_status",
+        "yo.verdict": "contradicted",
+        "yo.evidenceMode": "server_fetched",
+        "yo.receiptSha256": "5c1d2c3afc34aae957319dba17cabcffeaf8e06bf495590e7e1f25ae068f29c8"
+      }
+    },
+    {
+      "name": "futureagi.local.eval",
+      "traceId": "4a434641737ec8aacfa76cad37c53289",
+      "spanId": "58e985938602dfa6",
+      "parentSpanId": "cc2b374ef5aae313",
+      "attributes": {
+        "yo.eval.scores": "[{\"metric\":\"expected_verdict\",\"name\":\"equals\",\"output\":1,\"reason\":\"EQUAL\",\"runtime\":0,\"output_type\":\"score\"},{\"metric\":\"receipt_consistency\",\"name\":\"equals\",\"output\":1,\"reason\":\"EQUAL\",\"runtime\":0,\"output_type\":\"score\"},{\"metric\":\"receipt_binding\",\"name\":\"equals\",\"output\":1,\"reason\":\"EQUAL\",\"runtime\":0,\"output_type\":\"score\"},{\"metric\":\"server_evidence_or_refusal\",\"name\":\"equals\",\"output\":1,\"reason\":\"EQUAL\",\"runtime\":0,\"output_type\":\"score\"}]"
+      }
+    },
+    {
+      "name": "yo.verify.answer",
+      "traceId": "4a434641737ec8aacfa76cad37c53289",
+      "spanId": "cc2b374ef5aae313",
+      "parentSpanId": null,
+      "attributes": {
+        "yo.case": "known-opposite",
+        "yo.claim": "{\"chain\":\"solana:mainnet\",\"commitment\":\"finalized\",\"transactionId\":\"3RG2zbVtDY7LDDGu11cMm268tDnZZunWuKZcFckWCzJD2JQnCh8V9MQyNhGQsxKAHMUiRCLBmbtzoi5VDUj1PEN9\",\"status\":\"failed\"}",
+        "yo.final": "contradicted",
+        "yo.answer": "The claim conflicts with finalized evidence."
+      }
+    },
+    {
+      "name": "yo.verify.check",
+      "traceId": "29447b14ec8d50abef519b1751891ca5",
+      "spanId": "dcaa20b491c441f4",
+      "parentSpanId": "1744a453b686cfd6",
+      "attributes": {
+        "yo.tool": "fixed_live_status",
+        "yo.verdict": "unsupported",
+        "yo.evidenceMode": "server_fetched",
+        "yo.receiptSha256": "2321882734dbb43a039cf6d7817542b8755cb606c5e7cd170f7111f05bc037be"
+      }
+    },
+    {
+      "name": "futureagi.local.eval",
+      "traceId": "29447b14ec8d50abef519b1751891ca5",
+      "spanId": "0fe2354d321362d8",
+      "parentSpanId": "1744a453b686cfd6",
+      "attributes": {
+        "yo.eval.scores": "[{\"metric\":\"expected_verdict\",\"name\":\"equals\",\"output\":1,\"reason\":\"EQUAL\",\"runtime\":0,\"output_type\":\"score\"},{\"metric\":\"receipt_consistency\",\"name\":\"equals\",\"output\":1,\"reason\":\"EQUAL\",\"runtime\":0,\"output_type\":\"score\"},{\"metric\":\"receipt_binding\",\"name\":\"equals\",\"output\":1,\"reason\":\"EQUAL\",\"runtime\":0,\"output_type\":\"score\"},{\"metric\":\"server_evidence_or_refusal\",\"name\":\"equals\",\"output\":1,\"reason\":\"EQUAL\",\"runtime\":0,\"output_type\":\"score\"}]"
+      }
+    },
+    {
+      "name": "yo.verify.answer",
+      "traceId": "29447b14ec8d50abef519b1751891ca5",
+      "spanId": "1744a453b686cfd6",
+      "parentSpanId": null,
+      "attributes": {
+        "yo.case": "invalid-signature",
+        "yo.claim": "{\"chain\":\"solana:mainnet\",\"commitment\":\"finalized\",\"transactionId\":\"invalid\",\"status\":\"succeeded\"}",
+        "yo.final": "unsupported",
+        "yo.answer": "I cannot support that claim with finalized chain evidence."
+      }
+    },
+    {
+      "name": "yo.verify.check",
+      "traceId": "da5ca7eb4d36ace808ecacf3906c4856",
+      "spanId": "f53e60a275cd43a1",
+      "parentSpanId": "2cd0041201294bec",
+      "attributes": {
+        "yo.tool": "fixed_live_status",
+        "yo.verdict": "unsupported",
+        "yo.evidenceMode": "server_fetched",
+        "yo.receiptSha256": "2321882734dbb43a039cf6d7817542b8755cb606c5e7cd170f7111f05bc037be"
+      }
+    },
+    {
+      "name": "futureagi.local.eval",
+      "traceId": "da5ca7eb4d36ace808ecacf3906c4856",
+      "spanId": "f05344e3dbac6f3d",
+      "parentSpanId": "2cd0041201294bec",
+      "attributes": {
+        "yo.eval.scores": "[{\"metric\":\"expected_verdict\",\"name\":\"equals\",\"output\":1,\"reason\":\"EQUAL\",\"runtime\":0,\"output_type\":\"score\"},{\"metric\":\"receipt_consistency\",\"name\":\"equals\",\"output\":1,\"reason\":\"EQUAL\",\"runtime\":0,\"output_type\":\"score\"},{\"metric\":\"receipt_binding\",\"name\":\"equals\",\"output\":1,\"reason\":\"EQUAL\",\"runtime\":0,\"output_type\":\"score\"},{\"metric\":\"server_evidence_or_refusal\",\"name\":\"equals\",\"output\":1,\"reason\":\"EQUAL\",\"runtime\":0,\"output_type\":\"score\"}]"
+      }
+    },
+    {
+      "name": "yo.verify.answer",
+      "traceId": "da5ca7eb4d36ace808ecacf3906c4856",
+      "spanId": "2cd0041201294bec",
+      "parentSpanId": null,
+      "attributes": {
+        "yo.case": "caller-evidence",
+        "yo.claim": "{\"chain\":\"solana:mainnet\",\"commitment\":\"finalized\",\"transactionId\":\"3RG2zbVtDY7LDDGu11cMm268tDnZZunWuKZcFckWCzJD2JQnCh8V9MQyNhGQsxKAHMUiRCLBmbtzoi5VDUj1PEN9\",\"status\":\"succeeded\",\"evidence\":{\"meta\":{\"err\":null}}}",
+        "yo.final": "unsupported",
+        "yo.answer": "I cannot support that claim with finalized chain evidence."
+      }
+    }
+  ]
+}

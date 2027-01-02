@@ -1,0 +1,5 @@
+# January 1, 2027 (ET) maintainer rehearsal
+Fresh normal Windows clone of public commit 6c6db322a1837f4d81e520002389d43bc2f0f6bd, Node v26.3.0. Root npm test exited 0 (including 50 v0.5 offline regression scenarios). Ran node demo.mjs --live: 8/8 passed, zero inconclusive. A fresh npm ci --ignore-scripts, followed by the local Future AGI run with the same reviewer-selected success signature, returned 4/4, rejected the deliberate false-answer control and produced 12 correctly linked spans. Zero paid model calls. No new tests were used to estimate held-out accuracy. The Future AGI path is deterministic; not a model-backed trace.
+- live-demo.json: actual fresh demonstration results; 4 offline checks, 4 live checks.
+- futureagi-local.json: actual local SDK grades, public receipts and linked span attributes.
+The archived receipts' server_fetched mode describes how the saved results were acquired; simply reading this directory is not a new live check. Configured RPC agreement is not consensus. See the demo script and README to repeat.
