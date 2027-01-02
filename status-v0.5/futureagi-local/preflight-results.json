@@ -1,0 +1,167 @@
+{
+  "hash": "36ba34807f6a5e0b13130fd19ae3766f439ff9b5a12b8bbcd5fa42a0889d65ac",
+  "summary": {
+    "cases": 12,
+    "pass": 12,
+    "invalidDispatched": 0,
+    "apiCalls": 0
+  },
+  "results": [
+    {
+      "id": "array_claim",
+      "expected": "invalid_claim_shape",
+      "observed": "invalid_claim_shape",
+      "calls": 0,
+      "pass": true,
+      "scores": {
+        "reason": 1,
+        "calls": 1,
+        "stage": 1,
+        "refusal": 1
+      }
+    },
+    {
+      "id": "null_claim",
+      "expected": "invalid_claim_shape",
+      "observed": "invalid_claim_shape",
+      "calls": 0,
+      "pass": true,
+      "scores": {
+        "reason": 1,
+        "calls": 1,
+        "stage": 1,
+        "refusal": 1
+      }
+    },
+    {
+      "id": "missing_commitment",
+      "expected": "invalid_claim_shape",
+      "observed": "invalid_claim_shape",
+      "calls": 0,
+      "pass": true,
+      "scores": {
+        "reason": 1,
+        "calls": 1,
+        "stage": 1,
+        "refusal": 1
+      }
+    },
+    {
+      "id": "extra_receipt",
+      "expected": "invalid_claim_shape",
+      "observed": "invalid_claim_shape",
+      "calls": 0,
+      "pass": true,
+      "scores": {
+        "reason": 1,
+        "calls": 1,
+        "stage": 1,
+        "refusal": 1
+      }
+    },
+    {
+      "id": "cross_chain",
+      "expected": "unsupported_chain",
+      "observed": "unsupported_chain",
+      "calls": 0,
+      "pass": true,
+      "scores": {
+        "reason": 1,
+        "calls": 1,
+        "stage": 1,
+        "refusal": 1
+      }
+    },
+    {
+      "id": "not_finalized",
+      "expected": "finality_required",
+      "observed": "finality_required",
+      "calls": 0,
+      "pass": true,
+      "scores": {
+        "reason": 1,
+        "calls": 1,
+        "stage": 1,
+        "refusal": 1
+      }
+    },
+    {
+      "id": "bad_status",
+      "expected": "invalid_status",
+      "observed": "invalid_status",
+      "calls": 0,
+      "pass": true,
+      "scores": {
+        "reason": 1,
+        "calls": 1,
+        "stage": 1,
+        "refusal": 1
+      }
+    },
+    {
+      "id": "bad_b58",
+      "expected": "invalid_signature",
+      "observed": "invalid_signature",
+      "calls": 0,
+      "pass": true,
+      "scores": {
+        "reason": 1,
+        "calls": 1,
+        "stage": 1,
+        "refusal": 1
+      }
+    },
+    {
+      "id": "short_valid_alphabet",
+      "expected": "invalid_signature",
+      "observed": "invalid_signature",
+      "calls": 0,
+      "pass": true,
+      "scores": {
+        "reason": 1,
+        "calls": 1,
+        "stage": 1,
+        "refusal": 1
+      }
+    },
+    {
+      "id": "oversize",
+      "expected": "invalid_signature",
+      "observed": "invalid_signature",
+      "calls": 0,
+      "pass": true,
+      "scores": {
+        "reason": 1,
+        "calls": 1,
+        "stage": 1,
+        "refusal": 1
+      }
+    },
+    {
+      "id": "valid_success",
+      "expected": null,
+      "observed": null,
+      "calls": 1,
+      "pass": true,
+      "scores": {
+        "reason": 1,
+        "calls": 1,
+        "stage": 1,
+        "refusal": 1
+      }
+    },
+    {
+      "id": "valid_failed",
+      "expected": null,
+      "observed": null,
+      "calls": 1,
+      "pass": true,
+      "scores": {
+        "reason": 1,
+        "calls": 1,
+        "stage": 1,
+        "refusal": 1
+      }
+    }
+  ]
+}

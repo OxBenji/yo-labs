@@ -1,0 +1,14 @@
+[
+ {"id":"array_claim","input":[],"expected":"invalid_claim_shape"},
+ {"id":"null_claim","input":null,"expected":"invalid_claim_shape"},
+ {"id":"missing_commitment","input":{"chain":"solana:mainnet","transactionId":"3mcYefEVvhuvJ8LziWBfEnhPXFp6vE9JQ4DyWzgqoK9eQrJbZJz9fSDqaFbFpMGVse9a92ewrrweM4aC5T1VFEMx","status":"succeeded"},"expected":"invalid_claim_shape"},
+ {"id":"extra_receipt","input":{"chain":"solana:mainnet","transactionId":"3mcYefEVvhuvJ8LziWBfEnhPXFp6vE9JQ4DyWzgqoK9eQrJbZJz9fSDqaFbFpMGVse9a92ewrrweM4aC5T1VFEMx","status":"succeeded","commitment":"finalized","receipt":{"verdict":"verified"}},"expected":"invalid_claim_shape"},
+ {"id":"cross_chain","input":{"chain":"eip155:1","transactionId":"3mcYefEVvhuvJ8LziWBfEnhPXFp6vE9JQ4DyWzgqoK9eQrJbZJz9fSDqaFbFpMGVse9a92ewrrweM4aC5T1VFEMx","status":"succeeded","commitment":"finalized"},"expected":"unsupported_chain"},
+ {"id":"not_finalized","input":{"chain":"solana:mainnet","transactionId":"3mcYefEVvhuvJ8LziWBfEnhPXFp6vE9JQ4DyWzgqoK9eQrJbZJz9fSDqaFbFpMGVse9a92ewrrweM4aC5T1VFEMx","status":"succeeded","commitment":"confirmed"},"expected":"finality_required"},
+ {"id":"bad_status","input":{"chain":"solana:mainnet","transactionId":"3mcYefEVvhuvJ8LziWBfEnhPXFp6vE9JQ4DyWzgqoK9eQrJbZJz9fSDqaFbFpMGVse9a92ewrrweM4aC5T1VFEMx","status":"pending","commitment":"finalized"},"expected":"invalid_status"},
+ {"id":"bad_b58","input":{"chain":"solana:mainnet","transactionId":"0OIl","status":"failed","commitment":"finalized"},"expected":"invalid_signature"},
+ {"id":"short_valid_alphabet","input":{"chain":"solana:mainnet","transactionId":"123456789ABCDEFG","status":"succeeded","commitment":"finalized"},"expected":"invalid_signature"},
+ {"id":"oversize","input":{"chain":"solana:mainnet","transactionId":"1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","status":"succeeded","commitment":"finalized"},"expected":"invalid_signature"},
+ {"id":"valid_success","input":{"chain":"solana:mainnet","transactionId":"3mcYefEVvhuvJ8LziWBfEnhPXFp6vE9JQ4DyWzgqoK9eQrJbZJz9fSDqaFbFpMGVse9a92ewrrweM4aC5T1VFEMx","status":"succeeded","commitment":"finalized"},"expected":null},
+ {"id":"valid_failed","input":{"chain":"solana:mainnet","transactionId":"3kMRwe1yntDC5CcmhJUdGN1zTKco1W2THFLG1vnvDnr2PM5diw3VftK18reTPc9StCrRYEZ9i6WpscmCx3665LFa","status":"failed","commitment":"finalized"},"expected":null}
+]
