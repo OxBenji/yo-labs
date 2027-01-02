@@ -75,3 +75,6 @@ Run `npm test` from the repository root with Node.js 22+. A fresh clone of the a
 ## Contributing
 
 Report failures with the exact commit, Node version, minimal sanitized public fixture, reproduction command, expected and actual verdict, and method scope. Do not submit credentials, wallet private keys or private chat data. For security-sensitive findings, use GitHub's private vulnerability reporting if enabled; otherwise contact the maintainer privately before posting exploit details. Never assert a live chain verdict from caller-provided JSON. See [the audit record](https://justsayyo.xyz/control.html#activity/audit).
+
+## Experimental local MCP
+A separate [Solana-only local MCP integration](status-v0.5/mcp-local/README.md) exposes one read-only claim-checking tool through the official SDK. The 9 offline and 15 combined checks passed, including live receipt reruns. This does not unpause the old multi-chain MCP release or establish external agent adoption.

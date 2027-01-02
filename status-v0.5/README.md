@@ -43,3 +43,6 @@ The previously reviewed private verifier accepted a new real v1 transaction from
 
 ### Optional real model pilot
 The local Future AGI integration now also has an isolated, paid-model tool-use pilot. On Jan 1 (ET), six valid claims used real model calls and live receipts, two invalid claims were refused before model invocation, and all eight end-to-end cases passed. The set was small and used previously labeled transactions; this is not a learning or generalized accuracy result. See [model pilot setup and limitations](futureagi-local/README.md#real-model-tool-use-pilot-jan-1-2027-et). The default dependency-free verifier remains unchanged.
+
+### Optional MCP integration
+[Local MCP tool](mcp-local/README.md) uses the native checker with one read-only stdio tool. No model key, wallet, or hosted service is needed. The SDK client passed all 15 combined checks; no independent agent adoption is established.

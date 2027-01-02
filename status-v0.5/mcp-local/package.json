@@ -1,0 +1,1 @@
+{"name":"yo-verify-mcp-local","version":"0.1.0","private":true,"type":"module","engines":{"node":">=22"},"scripts":{"test":"node test.mjs","live":"node test.mjs --live"},"dependencies":{"@modelcontextprotocol/sdk":"1.32.3","zod":"4.6.7"}}

@@ -1,0 +1,158 @@
+{
+  "at": "2027-01-02T01:09:23.442Z",
+  "summary": {
+    "mode": "offline",
+    "checks": 9,
+    "passed": 9,
+    "modelCalls": 0
+  },
+  "rows": [
+    {
+      "id": "one-read-only-tool",
+      "pass": true,
+      "detail": [
+        {
+          "name": "check_solana_status",
+          "title": "Check finalized Solana transaction status",
+          "description": "Read-only. Verify a claim that a public Solana mainnet transaction succeeded or failed using fixed live RPC agreement. Returns a receipt, not a trading or swap assessment. Unsupported means insufficient evidence. No caller evidence or RPC override accepted.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "transactionId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 88
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "succeeded",
+                  "failed"
+                ]
+              }
+            },
+            "required": [
+              "transactionId",
+              "status"
+            ],
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "additionalProperties": false
+          },
+          "annotations": {
+            "readOnlyHint": true,
+            "destructiveHint": false,
+            "idempotentHint": true,
+            "openWorldHint": true
+          },
+          "execution": {
+            "taskSupport": "forbidden"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bad-signature",
+      "pass": true,
+      "detail": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"verdict\":\"unsupported\",\"reason\":\"invalid_signature\",\"receipt\":null}"
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "id": "caller-evidence",
+      "pass": true,
+      "detail": {
+        "content": [
+          {
+            "type": "text",
+            "text": "MCP error -32602: Input validation error: Invalid arguments for tool check_solana_status: Unrecognized key: \"evidence\""
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "id": "other-chain",
+      "pass": true,
+      "detail": {
+        "content": [
+          {
+            "type": "text",
+            "text": "MCP error -32602: Input validation error: Invalid arguments for tool check_solana_status: Unrecognized key: \"chain\""
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "id": "rpc-override",
+      "pass": true,
+      "detail": {
+        "content": [
+          {
+            "type": "text",
+            "text": "MCP error -32602: Input validation error: Invalid arguments for tool check_solana_status: Unrecognized key: \"rpc\""
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "id": "bad-status",
+      "pass": true,
+      "detail": {
+        "content": [
+          {
+            "type": "text",
+            "text": "MCP error -32602: Input validation error: Invalid arguments for tool check_solana_status: Invalid option: expected one of \"succeeded\"|\"failed\" at status"
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "id": "missing-status",
+      "pass": true,
+      "detail": {
+        "content": [
+          {
+            "type": "text",
+            "text": "MCP error -32602: Input validation error: Invalid arguments for tool check_solana_status: Invalid option: expected one of \"succeeded\"|\"failed\" at status"
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "id": "oversize",
+      "pass": true,
+      "detail": {
+        "content": [
+          {
+            "type": "text",
+            "text": "MCP error -32602: Input validation error: Invalid arguments for tool check_solana_status: Too big: expected string to have <=88 characters at transactionId"
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "id": "no-transaction-tool",
+      "pass": true,
+      "detail": {
+        "content": [
+          {
+            "type": "text",
+            "text": "MCP error -32602: Tool send_transaction not found"
+          }
+        ],
+        "isError": true
+      }
+    }
+  ]
+}
