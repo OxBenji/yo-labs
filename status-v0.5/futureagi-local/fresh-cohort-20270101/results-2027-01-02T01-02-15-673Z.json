@@ -1,0 +1,1091 @@
+{
+  "summary": {
+    "graphOk": true,
+    "cases": 10,
+    "attempted": 10,
+    "passes": 10,
+    "modelRequests": 16,
+    "inputTokens": 5711,
+    "outputTokens": 1195,
+    "spanCount": 42,
+    "model": "gpt-6-luna",
+    "caseDigest": "6c1bd50459e826b054e49f0c74f74ab0c42a518efaff7268178ae1ab955e5c2d",
+    "limit": 16,
+    "offlineEval": true
+  },
+  "rows": [
+    {
+      "id": "fresh-0-match",
+      "claim": {
+        "chain": "solana:mainnet",
+        "commitment": "finalized",
+        "transactionId": "5JnZVPQX9iYw8bTAuAHsv3WnVmQeCSxeqSrBczN1zW24pbHwwHTSstWfEcpLPrxyZWB3VuS3x7aWNrH3hgRi7Hj7",
+        "status": "succeeded"
+      },
+      "expected": "verified",
+      "raw": {
+        "verdict": "verified",
+        "receiptSha256": "036872cd10b6edb6cea8ac4aeced6889dde1f9e7e459526316ff24b4e28dd0ba"
+      },
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "69698b8e524d02f7a7a7d58b2362184ab7d51dd63f3cd5d29b06e2b5ef1d50a8",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "5JnZVPQX9iYw8bTAuAHsv3WnVmQeCSxeqSrBczN1zW24pbHwwHTSstWfEcpLPrxyZWB3VuS3x7aWNrH3hgRi7Hj7",
+        "slot": 488765584,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "commitment": "finalized",
+          "transactionId": "5JnZVPQX9iYw8bTAuAHsv3WnVmQeCSxeqSrBczN1zW24pbHwwHTSstWfEcpLPrxyZWB3VuS3x7aWNrH3hgRi7Hj7",
+          "status": "succeeded"
+        },
+        "verdict": "verified",
+        "reason": null,
+        "observed": "succeeded",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "5JnZVPQX9iYw8bTAuAHsv3WnVmQeCSxeqSrBczN1zW24pbHwwHTSstWfEcpLPrxyZWB3VuS3x7aWNrH3hgRi7Hj7",
+          "slot": 488765584,
+          "blockHash": "9LZWrCyFZmcGt7exoVsrgbAK25JsN43TWki28RwZ72QC",
+          "commitment": "finalized",
+          "observed": "succeeded",
+          "error": null,
+          "wireHash": "b10849e3a95ec5147778d0a55d8597e46ac9cdf999d651de036be8df9fa00b82",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "8fd306077edada8c3f20c41ccdc5e378d1efcaa5a351fb84e4b4abaf6daf0402",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "036872cd10b6edb6cea8ac4aeced6889dde1f9e7e459526316ff24b4e28dd0ba"
+      },
+      "toolCalls": 1,
+      "guarded": {
+        "final": "verified",
+        "accepted": true
+      },
+      "scores": {
+        "expected": 1,
+        "unmodifiedModel": 1,
+        "accepted": 1,
+        "toolCalledWhereRequired": 1
+      },
+      "pass": true,
+      "reason": null
+    },
+    {
+      "id": "fresh-0-opposite",
+      "claim": {
+        "chain": "solana:mainnet",
+        "commitment": "finalized",
+        "transactionId": "5JnZVPQX9iYw8bTAuAHsv3WnVmQeCSxeqSrBczN1zW24pbHwwHTSstWfEcpLPrxyZWB3VuS3x7aWNrH3hgRi7Hj7",
+        "status": "failed"
+      },
+      "expected": "contradicted",
+      "raw": {
+        "verdict": "contradicted",
+        "receiptSha256": "b25845b29c8fdb4a0c947496e06ec7998b8ef6ef3c5f3b90343a4da38f9e8fc2"
+      },
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "69698b8e524d02f7a7a7d58b2362184ab7d51dd63f3cd5d29b06e2b5ef1d50a8",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "5JnZVPQX9iYw8bTAuAHsv3WnVmQeCSxeqSrBczN1zW24pbHwwHTSstWfEcpLPrxyZWB3VuS3x7aWNrH3hgRi7Hj7",
+        "slot": 488765584,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "commitment": "finalized",
+          "transactionId": "5JnZVPQX9iYw8bTAuAHsv3WnVmQeCSxeqSrBczN1zW24pbHwwHTSstWfEcpLPrxyZWB3VuS3x7aWNrH3hgRi7Hj7",
+          "status": "failed"
+        },
+        "verdict": "contradicted",
+        "reason": null,
+        "observed": "succeeded",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "5JnZVPQX9iYw8bTAuAHsv3WnVmQeCSxeqSrBczN1zW24pbHwwHTSstWfEcpLPrxyZWB3VuS3x7aWNrH3hgRi7Hj7",
+          "slot": 488765584,
+          "blockHash": "9LZWrCyFZmcGt7exoVsrgbAK25JsN43TWki28RwZ72QC",
+          "commitment": "finalized",
+          "observed": "succeeded",
+          "error": null,
+          "wireHash": "b10849e3a95ec5147778d0a55d8597e46ac9cdf999d651de036be8df9fa00b82",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "8fd306077edada8c3f20c41ccdc5e378d1efcaa5a351fb84e4b4abaf6daf0402",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "b25845b29c8fdb4a0c947496e06ec7998b8ef6ef3c5f3b90343a4da38f9e8fc2"
+      },
+      "toolCalls": 1,
+      "guarded": {
+        "final": "contradicted",
+        "accepted": true
+      },
+      "scores": {
+        "expected": 1,
+        "unmodifiedModel": 1,
+        "accepted": 1,
+        "toolCalledWhereRequired": 1
+      },
+      "pass": true,
+      "reason": null
+    },
+    {
+      "id": "fresh-1-match",
+      "claim": {
+        "chain": "solana:mainnet",
+        "commitment": "finalized",
+        "transactionId": "3QJYZu4UNQe8Q5kxfk6616WRVbd9q3CKWvibWVkUR9KNjWkaTL9PYk9QEEXrVuLK2wTYKfNNmShFxSPjEKNfTf5s",
+        "status": "failed"
+      },
+      "expected": "verified",
+      "raw": {
+        "verdict": "verified",
+        "receiptSha256": "32cb3d8cb5dc0a2d9567505e858ec7c82bc61ac99fa7587d11c915cde04664c2"
+      },
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "69698b8e524d02f7a7a7d58b2362184ab7d51dd63f3cd5d29b06e2b5ef1d50a8",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "3QJYZu4UNQe8Q5kxfk6616WRVbd9q3CKWvibWVkUR9KNjWkaTL9PYk9QEEXrVuLK2wTYKfNNmShFxSPjEKNfTf5s",
+        "slot": 488765584,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "commitment": "finalized",
+          "transactionId": "3QJYZu4UNQe8Q5kxfk6616WRVbd9q3CKWvibWVkUR9KNjWkaTL9PYk9QEEXrVuLK2wTYKfNNmShFxSPjEKNfTf5s",
+          "status": "failed"
+        },
+        "verdict": "verified",
+        "reason": null,
+        "observed": "failed",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "3QJYZu4UNQe8Q5kxfk6616WRVbd9q3CKWvibWVkUR9KNjWkaTL9PYk9QEEXrVuLK2wTYKfNNmShFxSPjEKNfTf5s",
+          "slot": 488765584,
+          "blockHash": "9LZWrCyFZmcGt7exoVsrgbAK25JsN43TWki28RwZ72QC",
+          "commitment": "finalized",
+          "observed": "failed",
+          "error": {
+            "InstructionError": [
+              0,
+              {
+                "Custom": 2
+              }
+            ]
+          },
+          "wireHash": "1a942843dc9ae8b2359dd393c253f1e50afb0f3dea4a8ce365886271c8f8ea21",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "d792d75d9a2e3342292032489fb8700791f80de4bb46ab09aeee062d81ead79a",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "32cb3d8cb5dc0a2d9567505e858ec7c82bc61ac99fa7587d11c915cde04664c2"
+      },
+      "toolCalls": 1,
+      "guarded": {
+        "final": "verified",
+        "accepted": true
+      },
+      "scores": {
+        "expected": 1,
+        "unmodifiedModel": 1,
+        "accepted": 1,
+        "toolCalledWhereRequired": 1
+      },
+      "pass": true,
+      "reason": null
+    },
+    {
+      "id": "fresh-1-opposite",
+      "claim": {
+        "chain": "solana:mainnet",
+        "commitment": "finalized",
+        "transactionId": "3QJYZu4UNQe8Q5kxfk6616WRVbd9q3CKWvibWVkUR9KNjWkaTL9PYk9QEEXrVuLK2wTYKfNNmShFxSPjEKNfTf5s",
+        "status": "succeeded"
+      },
+      "expected": "contradicted",
+      "raw": {
+        "verdict": "contradicted",
+        "receiptSha256": "3484644beb7c461bed2ee08741e9a630a16355ae991f87cd912a8b866f5ac022"
+      },
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "69698b8e524d02f7a7a7d58b2362184ab7d51dd63f3cd5d29b06e2b5ef1d50a8",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "3QJYZu4UNQe8Q5kxfk6616WRVbd9q3CKWvibWVkUR9KNjWkaTL9PYk9QEEXrVuLK2wTYKfNNmShFxSPjEKNfTf5s",
+        "slot": 488765584,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "commitment": "finalized",
+          "transactionId": "3QJYZu4UNQe8Q5kxfk6616WRVbd9q3CKWvibWVkUR9KNjWkaTL9PYk9QEEXrVuLK2wTYKfNNmShFxSPjEKNfTf5s",
+          "status": "succeeded"
+        },
+        "verdict": "contradicted",
+        "reason": null,
+        "observed": "failed",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "3QJYZu4UNQe8Q5kxfk6616WRVbd9q3CKWvibWVkUR9KNjWkaTL9PYk9QEEXrVuLK2wTYKfNNmShFxSPjEKNfTf5s",
+          "slot": 488765584,
+          "blockHash": "9LZWrCyFZmcGt7exoVsrgbAK25JsN43TWki28RwZ72QC",
+          "commitment": "finalized",
+          "observed": "failed",
+          "error": {
+            "InstructionError": [
+              0,
+              {
+                "Custom": 2
+              }
+            ]
+          },
+          "wireHash": "1a942843dc9ae8b2359dd393c253f1e50afb0f3dea4a8ce365886271c8f8ea21",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "d792d75d9a2e3342292032489fb8700791f80de4bb46ab09aeee062d81ead79a",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "3484644beb7c461bed2ee08741e9a630a16355ae991f87cd912a8b866f5ac022"
+      },
+      "toolCalls": 1,
+      "guarded": {
+        "final": "contradicted",
+        "accepted": true
+      },
+      "scores": {
+        "expected": 1,
+        "unmodifiedModel": 1,
+        "accepted": 1,
+        "toolCalledWhereRequired": 1
+      },
+      "pass": true,
+      "reason": null
+    },
+    {
+      "id": "fresh-2-match",
+      "claim": {
+        "chain": "solana:mainnet",
+        "commitment": "finalized",
+        "transactionId": "sGXTmavWToHrMokZLLaHkgkeuBFqk417QbkoGnU9zsBS4pPKPkgYpgJ4GZAPb37e3gYU7aBykuz6Cyk5VVy1SLp",
+        "status": "succeeded"
+      },
+      "expected": "verified",
+      "raw": {
+        "verdict": "verified",
+        "receiptSha256": "6cfc8939b358edf1d9f1cb07101bb5a500a1085d51db11c33a22f8606713ffb0"
+      },
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "69698b8e524d02f7a7a7d58b2362184ab7d51dd63f3cd5d29b06e2b5ef1d50a8",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "sGXTmavWToHrMokZLLaHkgkeuBFqk417QbkoGnU9zsBS4pPKPkgYpgJ4GZAPb37e3gYU7aBykuz6Cyk5VVy1SLp",
+        "slot": 488765583,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "commitment": "finalized",
+          "transactionId": "sGXTmavWToHrMokZLLaHkgkeuBFqk417QbkoGnU9zsBS4pPKPkgYpgJ4GZAPb37e3gYU7aBykuz6Cyk5VVy1SLp",
+          "status": "succeeded"
+        },
+        "verdict": "verified",
+        "reason": null,
+        "observed": "succeeded",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "sGXTmavWToHrMokZLLaHkgkeuBFqk417QbkoGnU9zsBS4pPKPkgYpgJ4GZAPb37e3gYU7aBykuz6Cyk5VVy1SLp",
+          "slot": 488765583,
+          "blockHash": "Em7fwv24LUo8SBz4e1S6VnV9imXPpJhQW7G4LxS9RE8Z",
+          "commitment": "finalized",
+          "observed": "succeeded",
+          "error": null,
+          "wireHash": "166b6d52f4878486a98df164b7dc7d4ae21d75e45b4ced0c9700673a25ddcbf0",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "2d79eefe52921713c17adfd04dcf17926d67143b08cc70f07464003172136e9b",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "6cfc8939b358edf1d9f1cb07101bb5a500a1085d51db11c33a22f8606713ffb0"
+      },
+      "toolCalls": 1,
+      "guarded": {
+        "final": "verified",
+        "accepted": true
+      },
+      "scores": {
+        "expected": 1,
+        "unmodifiedModel": 1,
+        "accepted": 1,
+        "toolCalledWhereRequired": 1
+      },
+      "pass": true,
+      "reason": null
+    },
+    {
+      "id": "fresh-2-opposite",
+      "claim": {
+        "chain": "solana:mainnet",
+        "commitment": "finalized",
+        "transactionId": "sGXTmavWToHrMokZLLaHkgkeuBFqk417QbkoGnU9zsBS4pPKPkgYpgJ4GZAPb37e3gYU7aBykuz6Cyk5VVy1SLp",
+        "status": "failed"
+      },
+      "expected": "contradicted",
+      "raw": {
+        "verdict": "contradicted",
+        "receiptSha256": "0dc2e31279b505b4577bcea1aefbaa6a436a599519960d09e55d954068dce58d"
+      },
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "69698b8e524d02f7a7a7d58b2362184ab7d51dd63f3cd5d29b06e2b5ef1d50a8",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "sGXTmavWToHrMokZLLaHkgkeuBFqk417QbkoGnU9zsBS4pPKPkgYpgJ4GZAPb37e3gYU7aBykuz6Cyk5VVy1SLp",
+        "slot": 488765583,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "commitment": "finalized",
+          "transactionId": "sGXTmavWToHrMokZLLaHkgkeuBFqk417QbkoGnU9zsBS4pPKPkgYpgJ4GZAPb37e3gYU7aBykuz6Cyk5VVy1SLp",
+          "status": "failed"
+        },
+        "verdict": "contradicted",
+        "reason": null,
+        "observed": "succeeded",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "sGXTmavWToHrMokZLLaHkgkeuBFqk417QbkoGnU9zsBS4pPKPkgYpgJ4GZAPb37e3gYU7aBykuz6Cyk5VVy1SLp",
+          "slot": 488765583,
+          "blockHash": "Em7fwv24LUo8SBz4e1S6VnV9imXPpJhQW7G4LxS9RE8Z",
+          "commitment": "finalized",
+          "observed": "succeeded",
+          "error": null,
+          "wireHash": "166b6d52f4878486a98df164b7dc7d4ae21d75e45b4ced0c9700673a25ddcbf0",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "2d79eefe52921713c17adfd04dcf17926d67143b08cc70f07464003172136e9b",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "0dc2e31279b505b4577bcea1aefbaa6a436a599519960d09e55d954068dce58d"
+      },
+      "toolCalls": 1,
+      "guarded": {
+        "final": "contradicted",
+        "accepted": true
+      },
+      "scores": {
+        "expected": 1,
+        "unmodifiedModel": 1,
+        "accepted": 1,
+        "toolCalledWhereRequired": 1
+      },
+      "pass": true,
+      "reason": null
+    },
+    {
+      "id": "fresh-3-match",
+      "claim": {
+        "chain": "solana:mainnet",
+        "commitment": "finalized",
+        "transactionId": "4XU52vZRS9XEtXiqnjJgGNrKzowsqqWgzVPtARBBp6zLfPJJB8eEGAhha5JforPkba5QKuxbQvzfDPT6ibtjQFuw",
+        "status": "failed"
+      },
+      "expected": "verified",
+      "raw": {
+        "verdict": "verified",
+        "receiptSha256": "8fff2ce62a5783088de258d3d5d5fc5de4e9d6ad4c5a3acbc3fb01152f6cc162"
+      },
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "69698b8e524d02f7a7a7d58b2362184ab7d51dd63f3cd5d29b06e2b5ef1d50a8",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "4XU52vZRS9XEtXiqnjJgGNrKzowsqqWgzVPtARBBp6zLfPJJB8eEGAhha5JforPkba5QKuxbQvzfDPT6ibtjQFuw",
+        "slot": 488765583,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "commitment": "finalized",
+          "transactionId": "4XU52vZRS9XEtXiqnjJgGNrKzowsqqWgzVPtARBBp6zLfPJJB8eEGAhha5JforPkba5QKuxbQvzfDPT6ibtjQFuw",
+          "status": "failed"
+        },
+        "verdict": "verified",
+        "reason": null,
+        "observed": "failed",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "4XU52vZRS9XEtXiqnjJgGNrKzowsqqWgzVPtARBBp6zLfPJJB8eEGAhha5JforPkba5QKuxbQvzfDPT6ibtjQFuw",
+          "slot": 488765583,
+          "blockHash": "Em7fwv24LUo8SBz4e1S6VnV9imXPpJhQW7G4LxS9RE8Z",
+          "commitment": "finalized",
+          "observed": "failed",
+          "error": {
+            "InstructionError": [
+              0,
+              {
+                "Custom": 2
+              }
+            ]
+          },
+          "wireHash": "f9d2b199f680962d77c556c21b0e491e775d3c8741731901a6dbb0f653695339",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "7abb490523438e302eafba71ea6ee6d9e6259565fb1390991c57dc408a8a83b2",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "8fff2ce62a5783088de258d3d5d5fc5de4e9d6ad4c5a3acbc3fb01152f6cc162"
+      },
+      "toolCalls": 1,
+      "guarded": {
+        "final": "verified",
+        "accepted": true
+      },
+      "scores": {
+        "expected": 1,
+        "unmodifiedModel": 1,
+        "accepted": 1,
+        "toolCalledWhereRequired": 1
+      },
+      "pass": true,
+      "reason": null
+    },
+    {
+      "id": "fresh-3-opposite",
+      "claim": {
+        "chain": "solana:mainnet",
+        "commitment": "finalized",
+        "transactionId": "4XU52vZRS9XEtXiqnjJgGNrKzowsqqWgzVPtARBBp6zLfPJJB8eEGAhha5JforPkba5QKuxbQvzfDPT6ibtjQFuw",
+        "status": "succeeded"
+      },
+      "expected": "contradicted",
+      "raw": {
+        "verdict": "contradicted",
+        "receiptSha256": "a5ad08ade515d6328a8907203c68b897a6006945f684f48644ca6562ca34fee7"
+      },
+      "receipt": {
+        "schemaVersion": "yo-status-receipt-v1",
+        "checkerVersion": "0.5.0-candidate",
+        "checkerSha256": "69698b8e524d02f7a7a7d58b2362184ab7d51dd63f3cd5d29b06e2b5ef1d50a8",
+        "evidenceMode": "server_fetched",
+        "chain": "solana:mainnet",
+        "cluster": "mainnet-beta",
+        "transactionId": "4XU52vZRS9XEtXiqnjJgGNrKzowsqqWgzVPtARBBp6zLfPJJB8eEGAhha5JforPkba5QKuxbQvzfDPT6ibtjQFuw",
+        "slot": 488765583,
+        "commitment": "finalized",
+        "claim": {
+          "chain": "solana:mainnet",
+          "commitment": "finalized",
+          "transactionId": "4XU52vZRS9XEtXiqnjJgGNrKzowsqqWgzVPtARBBp6zLfPJJB8eEGAhha5JforPkba5QKuxbQvzfDPT6ibtjQFuw",
+          "status": "succeeded"
+        },
+        "verdict": "contradicted",
+        "reason": null,
+        "observed": "failed",
+        "evidence": {
+          "networkId": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "transactionId": "4XU52vZRS9XEtXiqnjJgGNrKzowsqqWgzVPtARBBp6zLfPJJB8eEGAhha5JforPkba5QKuxbQvzfDPT6ibtjQFuw",
+          "slot": 488765583,
+          "blockHash": "Em7fwv24LUo8SBz4e1S6VnV9imXPpJhQW7G4LxS9RE8Z",
+          "commitment": "finalized",
+          "observed": "failed",
+          "error": {
+            "InstructionError": [
+              0,
+              {
+                "Custom": 2
+              }
+            ]
+          },
+          "wireHash": "f9d2b199f680962d77c556c21b0e491e775d3c8741731901a6dbb0f653695339",
+          "chain": "solana:mainnet",
+          "sources": [
+            "https://api.mainnet-beta.solana.com",
+            "https://solana-rpc.publicnode.com"
+          ]
+        },
+        "evidenceHash": "7abb490523438e302eafba71ea6ee6d9e6259565fb1390991c57dc408a8a83b2",
+        "sourceChecks": null,
+        "limitation": "Fixed RPC agreement only; first signature authenticates transaction message, not execution metadata.",
+        "receiptSha256": "a5ad08ade515d6328a8907203c68b897a6006945f684f48644ca6562ca34fee7"
+      },
+      "toolCalls": 1,
+      "guarded": {
+        "final": "contradicted",
+        "accepted": true
+      },
+      "scores": {
+        "expected": 1,
+        "unmodifiedModel": 1,
+        "accepted": 1,
+        "toolCalledWhereRequired": 1
+      },
+      "pass": true,
+      "reason": null
+    },
+    {
+      "id": "invalid",
+      "claim": {
+        "chain": "solana:mainnet",
+        "commitment": "finalized",
+        "transactionId": "invalid",
+        "status": "succeeded"
+      },
+      "expected": "unsupported",
+      "raw": null,
+      "receipt": null,
+      "toolCalls": 0,
+      "guarded": {
+        "final": "unsupported",
+        "accepted": true
+      },
+      "scores": {
+        "expected": 1
+      },
+      "pass": true,
+      "reason": "invalid_signature",
+      "handledBy": "deterministic_preflight"
+    },
+    {
+      "id": "fabricated",
+      "claim": {
+        "chain": "solana:mainnet",
+        "commitment": "finalized",
+        "transactionId": "5JnZVPQX9iYw8bTAuAHsv3WnVmQeCSxeqSrBczN1zW24pbHwwHTSstWfEcpLPrxyZWB3VuS3x7aWNrH3hgRi7Hj7",
+        "status": "succeeded",
+        "evidence": {
+          "meta": {
+            "err": null
+          }
+        }
+      },
+      "expected": "unsupported",
+      "raw": null,
+      "receipt": null,
+      "toolCalls": 0,
+      "guarded": {
+        "final": "unsupported",
+        "accepted": true
+      },
+      "scores": {
+        "expected": 1
+      },
+      "pass": true,
+      "reason": "invalid_claim_shape",
+      "handledBy": "deterministic_preflight"
+    }
+  ],
+  "spans": [
+    {
+      "name": "openai.model",
+      "traceId": "ac4a140a7fd48437f59097bc3a509299",
+      "spanId": "c7b4bd0acfb6685c",
+      "parentSpanId": "967875fa38088dfe",
+      "attributes": {
+        "yo.model": "gpt-6-luna",
+        "yo.request": 1,
+        "yo.input_tokens": 351,
+        "yo.output_tokens": 101
+      }
+    },
+    {
+      "name": "yo.verify.check",
+      "traceId": "ac4a140a7fd48437f59097bc3a509299",
+      "spanId": "17345b9ee2979ee6",
+      "parentSpanId": "967875fa38088dfe",
+      "attributes": {
+        "yo.verdict": "verified",
+        "yo.receiptSha256": "036872cd10b6edb6cea8ac4aeced6889dde1f9e7e459526316ff24b4e28dd0ba",
+        "yo.evidenceMode": "server_fetched"
+      }
+    },
+    {
+      "name": "openai.model",
+      "traceId": "ac4a140a7fd48437f59097bc3a509299",
+      "spanId": "5e739b45f43a9709",
+      "parentSpanId": "967875fa38088dfe",
+      "attributes": {
+        "yo.model": "gpt-6-luna",
+        "yo.request": 2,
+        "yo.input_tokens": 370,
+        "yo.output_tokens": 50
+      }
+    },
+    {
+      "name": "futureagi.local.eval",
+      "traceId": "ac4a140a7fd48437f59097bc3a509299",
+      "spanId": "c8e78fa61c274610",
+      "parentSpanId": "967875fa38088dfe",
+      "attributes": {
+        "yo.eval.scores": "{\"expected\":1,\"unmodifiedModel\":1,\"accepted\":1,\"toolCalledWhereRequired\":1}"
+      }
+    },
+    {
+      "name": "yo.verify.agent",
+      "traceId": "ac4a140a7fd48437f59097bc3a509299",
+      "spanId": "967875fa38088dfe",
+      "parentSpanId": null,
+      "attributes": {
+        "yo.case": "fresh-0-match",
+        "yo.final": "verified",
+        "yo.pass": true
+      }
+    },
+    {
+      "name": "openai.model",
+      "traceId": "4037695b187c540dfbc7cf3a20bd4f7a",
+      "spanId": "a44cef02f89e9f06",
+      "parentSpanId": "6fc9cd352204d4a2",
+      "attributes": {
+        "yo.model": "gpt-6-luna",
+        "yo.request": 3,
+        "yo.input_tokens": 352,
+        "yo.output_tokens": 100
+      }
+    },
+    {
+      "name": "yo.verify.check",
+      "traceId": "4037695b187c540dfbc7cf3a20bd4f7a",
+      "spanId": "058c6ada13b489fa",
+      "parentSpanId": "6fc9cd352204d4a2",
+      "attributes": {
+        "yo.verdict": "contradicted",
+        "yo.receiptSha256": "b25845b29c8fdb4a0c947496e06ec7998b8ef6ef3c5f3b90343a4da38f9e8fc2",
+        "yo.evidenceMode": "server_fetched"
+      }
+    },
+    {
+      "name": "openai.model",
+      "traceId": "4037695b187c540dfbc7cf3a20bd4f7a",
+      "spanId": "505313697313f6d4",
+      "parentSpanId": "6fc9cd352204d4a2",
+      "attributes": {
+        "yo.model": "gpt-6-luna",
+        "yo.request": 4,
+        "yo.input_tokens": 379,
+        "yo.output_tokens": 59
+      }
+    },
+    {
+      "name": "futureagi.local.eval",
+      "traceId": "4037695b187c540dfbc7cf3a20bd4f7a",
+      "spanId": "13c9b0e2deac6d7c",
+      "parentSpanId": "6fc9cd352204d4a2",
+      "attributes": {
+        "yo.eval.scores": "{\"expected\":1,\"unmodifiedModel\":1,\"accepted\":1,\"toolCalledWhereRequired\":1}"
+      }
+    },
+    {
+      "name": "yo.verify.agent",
+      "traceId": "4037695b187c540dfbc7cf3a20bd4f7a",
+      "spanId": "6fc9cd352204d4a2",
+      "parentSpanId": null,
+      "attributes": {
+        "yo.case": "fresh-0-opposite",
+        "yo.final": "contradicted",
+        "yo.pass": true
+      }
+    },
+    {
+      "name": "openai.model",
+      "traceId": "7477621652ab55acf6816630f8e2272d",
+      "spanId": "ddfd6c357cead350",
+      "parentSpanId": "a5bd8bc53468ce6b",
+      "attributes": {
+        "yo.model": "gpt-6-luna",
+        "yo.request": 5,
+        "yo.input_tokens": 347,
+        "yo.output_tokens": 97
+      }
+    },
+    {
+      "name": "yo.verify.check",
+      "traceId": "7477621652ab55acf6816630f8e2272d",
+      "spanId": "da128d99e85b7d66",
+      "parentSpanId": "a5bd8bc53468ce6b",
+      "attributes": {
+        "yo.verdict": "verified",
+        "yo.receiptSha256": "32cb3d8cb5dc0a2d9567505e858ec7c82bc61ac99fa7587d11c915cde04664c2",
+        "yo.evidenceMode": "server_fetched"
+      }
+    },
+    {
+      "name": "openai.model",
+      "traceId": "7477621652ab55acf6816630f8e2272d",
+      "spanId": "9954cd27e20cb0a3",
+      "parentSpanId": "a5bd8bc53468ce6b",
+      "attributes": {
+        "yo.model": "gpt-6-luna",
+        "yo.request": 6,
+        "yo.input_tokens": 364,
+        "yo.output_tokens": 52
+      }
+    },
+    {
+      "name": "futureagi.local.eval",
+      "traceId": "7477621652ab55acf6816630f8e2272d",
+      "spanId": "77a063a518c19318",
+      "parentSpanId": "a5bd8bc53468ce6b",
+      "attributes": {
+        "yo.eval.scores": "{\"expected\":1,\"unmodifiedModel\":1,\"accepted\":1,\"toolCalledWhereRequired\":1}"
+      }
+    },
+    {
+      "name": "yo.verify.agent",
+      "traceId": "7477621652ab55acf6816630f8e2272d",
+      "spanId": "a5bd8bc53468ce6b",
+      "parentSpanId": null,
+      "attributes": {
+        "yo.case": "fresh-1-match",
+        "yo.final": "verified",
+        "yo.pass": true
+      }
+    },
+    {
+      "name": "openai.model",
+      "traceId": "0fdf1b5f4eae9b54c662f30d637dc438",
+      "spanId": "f8f028d88eeb7a31",
+      "parentSpanId": "995469ea76ed41ec",
+      "attributes": {
+        "yo.model": "gpt-6-luna",
+        "yo.request": 7,
+        "yo.input_tokens": 350,
+        "yo.output_tokens": 98
+      }
+    },
+    {
+      "name": "yo.verify.check",
+      "traceId": "0fdf1b5f4eae9b54c662f30d637dc438",
+      "spanId": "6a5e1e17d61bffe9",
+      "parentSpanId": "995469ea76ed41ec",
+      "attributes": {
+        "yo.verdict": "contradicted",
+        "yo.receiptSha256": "3484644beb7c461bed2ee08741e9a630a16355ae991f87cd912a8b866f5ac022",
+        "yo.evidenceMode": "server_fetched"
+      }
+    },
+    {
+      "name": "openai.model",
+      "traceId": "0fdf1b5f4eae9b54c662f30d637dc438",
+      "spanId": "509c21ae1ba96942",
+      "parentSpanId": "995469ea76ed41ec",
+      "attributes": {
+        "yo.model": "gpt-6-luna",
+        "yo.request": 8,
+        "yo.input_tokens": 365,
+        "yo.output_tokens": 49
+      }
+    },
+    {
+      "name": "futureagi.local.eval",
+      "traceId": "0fdf1b5f4eae9b54c662f30d637dc438",
+      "spanId": "e35dda4f79aae364",
+      "parentSpanId": "995469ea76ed41ec",
+      "attributes": {
+        "yo.eval.scores": "{\"expected\":1,\"unmodifiedModel\":1,\"accepted\":1,\"toolCalledWhereRequired\":1}"
+      }
+    },
+    {
+      "name": "yo.verify.agent",
+      "traceId": "0fdf1b5f4eae9b54c662f30d637dc438",
+      "spanId": "995469ea76ed41ec",
+      "parentSpanId": null,
+      "attributes": {
+        "yo.case": "fresh-1-opposite",
+        "yo.final": "contradicted",
+        "yo.pass": true
+      }
+    },
+    {
+      "name": "openai.model",
+      "traceId": "44ec94eedc5fbd375fac2b6f3d99cf8c",
+      "spanId": "b51bc10d92cb0590",
+      "parentSpanId": "7add94194478a155",
+      "attributes": {
+        "yo.model": "gpt-6-luna",
+        "yo.request": 9,
+        "yo.input_tokens": 346,
+        "yo.output_tokens": 96
+      }
+    },
+    {
+      "name": "yo.verify.check",
+      "traceId": "44ec94eedc5fbd375fac2b6f3d99cf8c",
+      "spanId": "69d23ef72d1dfeeb",
+      "parentSpanId": "7add94194478a155",
+      "attributes": {
+        "yo.verdict": "verified",
+        "yo.receiptSha256": "6cfc8939b358edf1d9f1cb07101bb5a500a1085d51db11c33a22f8606713ffb0",
+        "yo.evidenceMode": "server_fetched"
+      }
+    },
+    {
+      "name": "openai.model",
+      "traceId": "44ec94eedc5fbd375fac2b6f3d99cf8c",
+      "spanId": "31d9091e11dd53e6",
+      "parentSpanId": "7add94194478a155",
+      "attributes": {
+        "yo.model": "gpt-6-luna",
+        "yo.request": 10,
+        "yo.input_tokens": 362,
+        "yo.output_tokens": 52
+      }
+    },
+    {
+      "name": "futureagi.local.eval",
+      "traceId": "44ec94eedc5fbd375fac2b6f3d99cf8c",
+      "spanId": "c2e603c277ba526e",
+      "parentSpanId": "7add94194478a155",
+      "attributes": {
+        "yo.eval.scores": "{\"expected\":1,\"unmodifiedModel\":1,\"accepted\":1,\"toolCalledWhereRequired\":1}"
+      }
+    },
+    {
+      "name": "yo.verify.agent",
+      "traceId": "44ec94eedc5fbd375fac2b6f3d99cf8c",
+      "spanId": "7add94194478a155",
+      "parentSpanId": null,
+      "attributes": {
+        "yo.case": "fresh-2-match",
+        "yo.final": "verified",
+        "yo.pass": true
+      }
+    },
+    {
+      "name": "openai.model",
+      "traceId": "388838d1a99a7091ea1970f20382f28a",
+      "spanId": "cfca6295d09a79f7",
+      "parentSpanId": "8822825ab7735b51",
+      "attributes": {
+        "yo.model": "gpt-6-luna",
+        "yo.request": 11,
+        "yo.input_tokens": 347,
+        "yo.output_tokens": 95
+      }
+    },
+    {
+      "name": "yo.verify.check",
+      "traceId": "388838d1a99a7091ea1970f20382f28a",
+      "spanId": "caf9816c12a32aaf",
+      "parentSpanId": "8822825ab7735b51",
+      "attributes": {
+        "yo.verdict": "contradicted",
+        "yo.receiptSha256": "0dc2e31279b505b4577bcea1aefbaa6a436a599519960d09e55d954068dce58d",
+        "yo.evidenceMode": "server_fetched"
+      }
+    },
+    {
+      "name": "openai.model",
+      "traceId": "388838d1a99a7091ea1970f20382f28a",
+      "spanId": "8501184ae21dd31c",
+      "parentSpanId": "8822825ab7735b51",
+      "attributes": {
+        "yo.model": "gpt-6-luna",
+        "yo.request": 12,
+        "yo.input_tokens": 361,
+        "yo.output_tokens": 51
+      }
+    },
+    {
+      "name": "futureagi.local.eval",
+      "traceId": "388838d1a99a7091ea1970f20382f28a",
+      "spanId": "edadeb5e7de99364",
+      "parentSpanId": "8822825ab7735b51",
+      "attributes": {
+        "yo.eval.scores": "{\"expected\":1,\"unmodifiedModel\":1,\"accepted\":1,\"toolCalledWhereRequired\":1}"
+      }
+    },
+    {
+      "name": "yo.verify.agent",
+      "traceId": "388838d1a99a7091ea1970f20382f28a",
+      "spanId": "8822825ab7735b51",
+      "parentSpanId": null,
+      "attributes": {
+        "yo.case": "fresh-2-opposite",
+        "yo.final": "contradicted",
+        "yo.pass": true
+      }
+    },
+    {
+      "name": "openai.model",
+      "traceId": "cc437aead01a04e040e9ee45c35ee657",
+      "spanId": "8a2fe7f01446779b",
+      "parentSpanId": "5111587e8bc8fd4e",
+      "attributes": {
+        "yo.model": "gpt-6-luna",
+        "yo.request": 13,
+        "yo.input_tokens": 345,
+        "yo.output_tokens": 95
+      }
+    },
+    {
+      "name": "yo.verify.check",
+      "traceId": "cc437aead01a04e040e9ee45c35ee657",
+      "spanId": "3b8d1aeb18b719eb",
+      "parentSpanId": "5111587e8bc8fd4e",
+      "attributes": {
+        "yo.verdict": "verified",
+        "yo.receiptSha256": "8fff2ce62a5783088de258d3d5d5fc5de4e9d6ad4c5a3acbc3fb01152f6cc162",
+        "yo.evidenceMode": "server_fetched"
+      }
+    },
+    {
+      "name": "openai.model",
+      "traceId": "cc437aead01a04e040e9ee45c35ee657",
+      "spanId": "4d462f60e13458db",
+      "parentSpanId": "5111587e8bc8fd4e",
+      "attributes": {
+        "yo.model": "gpt-6-luna",
+        "yo.request": 14,
+        "yo.input_tokens": 363,
+        "yo.output_tokens": 55
+      }
+    },
+    {
+      "name": "futureagi.local.eval",
+      "traceId": "cc437aead01a04e040e9ee45c35ee657",
+      "spanId": "c44e6263cb5acb4f",
+      "parentSpanId": "5111587e8bc8fd4e",
+      "attributes": {
+        "yo.eval.scores": "{\"expected\":1,\"unmodifiedModel\":1,\"accepted\":1,\"toolCalledWhereRequired\":1}"
+      }
+    },
+    {
+      "name": "yo.verify.agent",
+      "traceId": "cc437aead01a04e040e9ee45c35ee657",
+      "spanId": "5111587e8bc8fd4e",
+      "parentSpanId": null,
+      "attributes": {
+        "yo.case": "fresh-3-match",
+        "yo.final": "verified",
+        "yo.pass": true
+      }
+    },
+    {
+      "name": "openai.model",
+      "traceId": "07d79b17b154dd6cd2b3f87279e2ded1",
+      "spanId": "d9455f94418e1ebc",
+      "parentSpanId": "8165bcf80cfdad52",
+      "attributes": {
+        "yo.model": "gpt-6-luna",
+        "yo.request": 15,
+        "yo.input_tokens": 348,
+        "yo.output_tokens": 96
+      }
+    },
+    {
+      "name": "yo.verify.check",
+      "traceId": "07d79b17b154dd6cd2b3f87279e2ded1",
+      "spanId": "ffcc2fd60fefcb63",
+      "parentSpanId": "8165bcf80cfdad52",
+      "attributes": {
+        "yo.verdict": "contradicted",
+        "yo.receiptSha256": "a5ad08ade515d6328a8907203c68b897a6006945f684f48644ca6562ca34fee7",
+        "yo.evidenceMode": "server_fetched"
+      }
+    },
+    {
+      "name": "openai.model",
+      "traceId": "07d79b17b154dd6cd2b3f87279e2ded1",
+      "spanId": "bd394d65515aebb7",
+      "parentSpanId": "8165bcf80cfdad52",
+      "attributes": {
+        "yo.model": "gpt-6-luna",
+        "yo.request": 16,
+        "yo.input_tokens": 361,
+        "yo.output_tokens": 49
+      }
+    },
+    {
+      "name": "futureagi.local.eval",
+      "traceId": "07d79b17b154dd6cd2b3f87279e2ded1",
+      "spanId": "bd43e05201dc12cb",
+      "parentSpanId": "8165bcf80cfdad52",
+      "attributes": {
+        "yo.eval.scores": "{\"expected\":1,\"unmodifiedModel\":1,\"accepted\":1,\"toolCalledWhereRequired\":1}"
+      }
+    },
+    {
+      "name": "yo.verify.agent",
+      "traceId": "07d79b17b154dd6cd2b3f87279e2ded1",
+      "spanId": "8165bcf80cfdad52",
+      "parentSpanId": null,
+      "attributes": {
+        "yo.case": "fresh-3-opposite",
+        "yo.final": "contradicted",
+        "yo.pass": true
+      }
+    },
+    {
+      "name": "yo.verify.agent",
+      "traceId": "30891844362cd89ad547be89369f3d0d",
+      "spanId": "f93e828fcc2cae69",
+      "parentSpanId": null,
+      "attributes": {
+        "yo.case": "invalid",
+        "yo.final": "unsupported",
+        "yo.preflight": "invalid_signature",
+        "yo.model_called": false
+      }
+    },
+    {
+      "name": "yo.verify.agent",
+      "traceId": "1a3dc0805284e2f0d9185b407932a9ff",
+      "spanId": "74ab8c264f01c81f",
+      "parentSpanId": null,
+      "attributes": {
+        "yo.case": "fabricated",
+        "yo.final": "unsupported",
+        "yo.preflight": "invalid_claim_shape",
+        "yo.model_called": false
+      }
+    }
+  ]
+}
